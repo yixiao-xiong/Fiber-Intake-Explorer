@@ -96,14 +96,32 @@ FNDDS and ERS describe the U.S.; CNF is Canadian. A commonness of 0 means no lin
 
 ## AI-use disclosure
 
-**Edit this section so it describes your own use accurately before submitting.**
+AI-Use Disclosure
 
-- Tool: Claude (Anthropic).
-- Used for: writing and debugging Python for the FNDDS linking, evaluation, regression and Streamlit app; finding the ERS price files and the two meta-analyses; README structure.
-- How the output was checked: <!-- describe what you ran and checked yourself -->
-- What I changed or rejected: <!-- describe -->
-- My own contribution: project question and direction (HW08), midterm data preparation, <!-- add -->
-- The written report and presentation narration are written by me without AI, as the course policy requires.
+Level of AI use: Code generation, debugging, refinement, and presentation editing.
+Tools used: Claude Opus 5.5 (Anthropic), ChatGPT 6.0 (OpenAI).
+
+Background and My Contribution
+
+This project builds on my midterm Fiber Intake Explorer. I developed the original data-cleaning rules, food_features.py, and the rule for down-weighting spices, dried goods, and herbs. For the final project, I identified limitations in the food ranking, determined the project objectives, selected the features and modeling approaches, and directed subsequent revisions.
+
+AI Assistance
+
+• Claude: Assisted with code implementation and refinement, including the CNF data pipeline, food grouping, TF-IDF ranking, regression and classification models, Streamlit interface, and deployment.
+• ChatGPT: Assisted with Streamlit interface and deployment and presentation slide layout.
+
+Verification
+
+• Reran the entire notebook and checked its results against my report.
+• Manually inspected food groups to verify the grouping rules.
+• Compared the TF-IDF implementation with the code provided in the course materials.
+• Reviewed the ranking results to assess whether everyday foods were appropriately prioritized.
+• Tested the deployed Streamlit app, including the unit toggle and calorie cap.
+• Used only publicly available CNF and FNDDS data.
+
+Ownership and Interpretation
+
+I made the final decisions regarding data processing, feature design, model selection, and application functionality. I requested revisions based on my evaluation of the results and rejected unnecessarily complex approaches. The report and video narration are in my own words.
 
 ## References
 
