@@ -1,0 +1,5 @@
+method,coverage,spearman_test_half,auc_common_food,best_tau
+Midterm keyword list (baseline),0.3814516129032258,0.15510297444572735,0.5589301847795146,0.5
+Exact USDA code link only,0.2661290322580645,,,0.5
+"TF-IDF without head-word rule (tau=0.5, own code hidden)",0.5112903225806451,0.40551725090235646,0.642359435141524,0.5
+"TF-IDF + head-word rule (tau=0.5, own code hidden) - final",0.4967741935483871,0.39861950682327535,0.6477679179197763,0.5

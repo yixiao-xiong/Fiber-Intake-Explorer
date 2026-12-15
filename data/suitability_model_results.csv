@@ -1,0 +1,9 @@
+model,auc,precision,recall,f1,best_model
+Baseline: always 'suitable',0.5,0.0,0.0,0.0,Random forest (nutrients + serving)
+Logistic regression (nutrients),0.792521022371298,0.5298245614035088,0.648068669527897,0.583011583011583,Random forest (nutrients + serving)
+Random forest (nutrients),0.9307764106192276,0.7903930131004366,0.776824034334764,0.7835497835497836,Random forest (nutrients + serving)
+Neural net MLP (nutrients),0.8678137160051315,0.7843137254901961,0.6866952789699571,0.7322654462242563,Random forest (nutrients + serving)
+Logistic regression (nutrients + serving),0.8589828283560145,0.5522388059701493,0.7939914163090128,0.6514084507042254,Random forest (nutrients + serving)
+Random forest (nutrients + serving),0.9700934659103018,0.8319672131147541,0.871244635193133,0.8511530398322851,Random forest (nutrients + serving)
+Neural net MLP (nutrients + serving),0.9305633100485443,0.8584905660377359,0.7811158798283262,0.8179775280898877,Random forest (nutrients + serving)
+Neural net MLP (nutrients + serving + name),0.9830926007219847,0.9579439252336449,0.8798283261802575,0.9172259507829977,Random forest (nutrients + serving)

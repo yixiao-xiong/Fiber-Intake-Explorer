@@ -1,0 +1,1241 @@
+Food_Code,Food_Description_EN,category,fiber_g,predicted_fiber_g,error_g
+1484,"Acerola (West Indian cherry), raw",Fruit,1.1,0.8990800793650796,-0.20091992063492048
+1485,"Acerola (West Indian cherry), juice, raw",Fruit,0.3,1.1931523280423273,0.8931523280423272
+1486,"Apple, raw, without skin, sliced, cooked, microwaved",Fruit,2.8,1.655972671957671,-1.1440273280423288
+1487,"Apple, canned, sweetened, sliced, heated",Fruit,2.0,1.8006978571428562,-0.19930214285714376
+1488,"Apple, dehydrated (low moisture), sulphured, uncooked",Fruit,12.4,11.372359365079362,-1.0276406349206386
+1489,"Apple, dehydrated (low moisture), sulphured, cooked",Fruit,2.6,1.5098795555555569,-1.0901204444444432
+1490,"Apple, dried, sulphured, uncooked",Fruit,8.7,5.429171727513228,-3.2708282724867717
+1491,"Apple, dried, sulphured, stewed, no added sugar",Fruit,2.0,1.1428856455026455,-0.8571143544973545
+1492,"Apple, dried, sulphured, stewed, added sugar",Fruit,1.9,1.349223907407408,-0.550776092592592
+1493,"Apple, frozen, sliced, unsweetened, unheated",Fruit,1.3,1.2083245105820115,-0.09167548941798853
+1494,"Apple, frozen, sliced, unsweetened, heated",Fruit,1.3,1.3810348015873026,0.08103480158730259
+1495,"Apple juice, canned or bottled, without added vitamin C",Fruit,0.2,0.9786555555555551,0.778655555555555
+1496,"Apple juice, frozen concentrate, undiluted, without vitamin C",Fruit,0.4,2.1846858465608467,1.7846858465608468
+1497,"Apple juice, frozen concentrate, diluted, without added vitamin C",Fruit,0.1,0.6674312037037029,0.5674312037037029
+1498,"Apricot, raw",Fruit,2.0,4.076855142857143,2.076855142857143
+1499,"Apricot, canned halves with skin, water pack, solids and liquid",Fruit,1.6,1.6871476190476196,0.08714761904761947
+1500,"Apricot, canned, whole, peeled, water pack, solids and liquid",Fruit,1.1,1.435943677248676,0.3359436772486759
+1501,"Apricot, canned halves with skin, juice pack, solids and liquid",Fruit,1.6,1.4558446428571432,-0.14415535714285688
+1502,"Apricot, canned halves with skin, extra light syrup, solids and liquid",Fruit,1.6,1.216020079365079,-0.38397992063492103
+1503,"Apricot, canned halves with skin, light syrup pack, solids and liquid",Fruit,1.6,1.3643679920634928,-0.2356320079365073
+1504,"Apricot, canned halves with skin, heavy syrup pack, solids and liquid",Fruit,1.6,1.5080814550264543,-0.09191854497354579
+1505,"Apricot, canned, whole, peeled, heavy syrup pack, solids and liquid",Fruit,1.6,1.2756401693121697,-0.32435983068783036
+1506,"Apricot, canned, whole, peeled, extra heavy syrup pack, solids and liquid",Fruit,1.6,1.4108314523809529,-0.18916854761904722
+1507,"Apricot, dried, sulphured, uncooked",Fruit,7.3,7.276858439153439,-0.02314156084656105
+1508,"Apricot, dried, sulphured, cooked, no added sugar",Fruit,2.6,2.6485810000000005,0.04858100000000043
+1509,"Apricot, dried, sulphured, cooked, added sugar",Fruit,4.1,4.33936478835979,0.23936478835979003
+1510,"Apricot, frozen, sweetened",Fruit,2.2,1.999440304232804,-0.20055969576719623
+1511,"Avocado, raw, all commercial varieties",Fruit,6.7,2.8692877857142904,-3.8307122142857097
+1512,"Avocado, raw, california",Fruit,6.8,3.9449613492063493,-2.8550386507936505
+1513,"Avocado, raw, florida",Fruit,5.6,1.7787371865079369,-3.821262813492063
+1514,"Banana, dehydrated or banana powder",Fruit,9.9,12.999030952380952,3.099030952380952
+1515,"Blackberry, raw",Fruit,5.3,2.127101797979799,-3.172898202020201
+1516,"Blackberry, canned, heavy syrup pack, solids and liquid",Fruit,3.4,2.426839365079366,-0.9731606349206339
+1517,"Blackberry, frozen, unsweetened",Fruit,5.0,3.716005555555558,-1.283994444444442
+1518,"Blueberry, canned, heavy syrup pack, solids and liquid",Fruit,1.6,2.0821286111111115,0.4821286111111114
+1519,"Blueberry, frozen, sweetened",Fruit,2.2,1.6214159259259258,-0.5785840740740744
+1520,"Boysenberry, canned, heavy syrup pack, solids and liquid",Fruit,2.6,2.0016892724867734,-0.5983107275132267
+1521,"Boysenberry, frozen, unsweetened",Fruit,5.3,2.3369845370370377,-2.963015462962962
+1522,"Breadfruit, raw",Fruit,4.9,3.613490738335739,-1.2865092616642615
+1523,"Carambola (star fruit), raw",Fruit,2.8,1.6137632936507933,-1.1862367063492065
+1525,"Cherimoya, raw",Fruit,2.3,2.8713032724867724,0.5713032724867726
+1526,"Cherry, sour, red, raw",Fruit,1.6,2.5465032335257325,0.9465032335257324
+1527,"Cherry, sour, red, canned, water pack, solids and liquid",Fruit,1.1,2.303164285714286,1.2031642857142861
+1528,"Cherry, sour, red, canned, heavy syrup pack, solids and liquid",Fruit,1.1,2.0713029894179913,0.9713029894179912
+1529,"Cherry, sour, red, canned, extra heavy syrup pack, solids and liquid",Fruit,0.8,3.200128134920634,2.4001281349206343
+1530,"Cherry sour, red, frozen, unsweetened",Fruit,1.6,2.813030619047618,1.2130306190476179
+1531,"Cherry, sweet, raw",Fruit,2.1,2.900560952380952,0.8005609523809518
+1532,"Cherry, sweet, canned, water pack, solids and liquid",Fruit,1.5,1.6845199470899472,0.18451994708994723
+1533,"Cherry, sweet, canned, juice pack, solids and liquid",Fruit,1.5,2.253145634920637,0.7531456349206369
+1534,"Cherry, sweet, canned, heavy syrup pack",Fruit,1.4,2.108629708994707,0.7086297089947071
+1535,"Cherry, sweet, canned, extra heavy syrup pack, solids and liquid",Fruit,1.5,3.773283477633476,2.273283477633476
+1536,"Cherry, sweet, frozen, sweetened",Fruit,2.1,2.7273450360750378,0.6273450360750377
+1537,"Crabapple, raw",Fruit,2.6,2.0130291798941795,-0.5869708201058206
+1538,"Cranberry, raw",Fruit,3.6,1.071647116402116,-2.528352883597884
+1539,"Sauce, cranberry, canned, sweetened",Fruit,1.1,4.738167920634921,3.638167920634921
+1540,"Cranberry orange relish, canned",Fruit,0.0,1.9124402142857138,1.9124402142857138
+1542,"Currant, zante, dried",Fruit,4.4,7.423924470899471,3.0239244708994706
+1543,"Custard-apple, raw",Fruit,2.4,5.373367870370372,2.9733678703703723
+1544,"Elderberry, raw",Fruit,7.0,3.2657302116402143,-3.7342697883597857
+1545,"Fig, canned, water pack, solids and liquid",Fruit,2.2,0.9552223015873011,-1.244777698412699
+1546,"Fig, canned, light syrup pack, solids and liquid",Fruit,1.8,1.5012934629629628,-0.2987065370370372
+1547,"Fig, canned, heavy syrup pack, solids and liquid",Fruit,2.2,1.0297473068783065,-1.1702526931216937
+1549,"Fig, dried, uncooked",Fruit,9.8,7.747078452380953,-2.0529215476190474
+1550,"Fig, dried, cooked",Fruit,4.2,4.214112645502647,0.014112645502646792
+1551,"Fruit cocktail (peach, pear, apricot, pineapple, cherry, grape), canned, water pack, solids and liquid",Fruit,1.0,0.8862498544973547,-0.11375014550264528
+1552,"Fruit cocktail (peach, pear, apricot, pineapple, cherry, grape), canned, juice pack, solids and liquid",Fruit,1.0,1.1214393386243384,0.12143933862433842
+1553,"Fruit cocktail (peach, pear, apricot, pineapple, cherry, grape), canned, extra light syrup pack, solids and liquid",Fruit,1.1,0.9241213492063484,-0.17587865079365173
+1554,"Fruit cocktail (peach, pear, apricot, pineapple, cherry, grape), canned, light syrup pack, solids and liquid",Fruit,1.0,1.2986484126984135,0.29864841269841347
+1555,"Fruit cocktail (peach, pear, apricot, pineapple, cherry, grape), canned, heavy syrup pack, solids and liquid",Fruit,1.0,1.36412970899471,0.36412970899471
+1556,"Fruit cocktail (peach, pear, apricot, pineapple, cherry, grape), canned, extra heavy syrup, solids and liquid",Fruit,1.1,1.45865682010582,0.35865682010582
+1557,"Fruit salad (peach, pear, apricot, pineapple, cherry), canned, water pack, solids and liquid",Fruit,1.0,0.9146774074074078,-0.08532259259259223
+1558,"Fruit salad (peach, pear, apricot, pineapple, cherry), canned, heavy syrup pack, solids and liquid",Fruit,1.0,1.1655878095238092,0.16558780952380925
+1559,"Fruit salad (peach, pear, apricot, pineapple, cherry), canned, extra heavy syrup pack, solids and liquid",Fruit,1.0,1.2217711904761905,0.22177119047619054
+1560,Gooseberry raw,Fruit,4.3,2.8714523544973556,-1.4285476455026442
+1561,"Gooseberry, canned, light syrup pack, solids and liquid",Fruit,2.4,1.5529000793650778,-0.8470999206349221
+1562,"Grapefruit, pink or red, all areas, raw",Fruit,1.6,1.7736967316017305,0.17369673160173038
+1563,"Grapefruit, pink or red, california or arizona, raw",Fruit,1.6,0.7515992857142851,-0.848400714285715
+1564,"Grapefruit, pink or red, florida, raw",Fruit,1.1,0.8176900132275128,-0.2823099867724873
+1565,"Grapefruit, white, california, raw",Fruit,1.6,1.7970602910052913,0.1970602910052912
+1566,"Grapefruit, white, florida, raw",Fruit,1.6,1.555974126984128,-0.04402587301587202
+1567,"Grapefruit, canned, water pack, solids and liquid",Fruit,0.4,1.066733928571428,0.6667339285714279
+1568,"Grapefruit, canned, juice pack, solids and liquid",Fruit,0.4,2.01498146825397,1.61498146825397
+1569,"Grapefruit, canned, light syrup pack, solids and liquid",Fruit,0.4,1.288793825396826,0.888793825396826
+1570,"Grapefruit juice, canned, sweetened",Fruit,0.1,1.498753439153441,1.3987534391534409
+1571,"Grapefruit juice, frozen concentrate, undiluted",Fruit,0.4,7.947358743386239,7.547358743386239
+1572,"Grapefruit juice, white, raw",Fruit,0.1,1.5473854497354498,1.4473854497354497
+1573,"Grape, North American type (slip skin), raw",Fruit,0.9,2.0802785714285723,1.1802785714285724
+1574,"Grape, thompson seedless, canned, water pack, solids and liquid",Fruit,0.6,1.435839537037037,0.835839537037037
+1575,"Grape, thompson seedless, canned, heavy syrup pack, solids and liquid",Fruit,0.6,1.4397512301587296,0.8397512301587297
+1576,"Grape juice, canned or bottled, without added vitamin C",Fruit,0.2,0.8537141084656086,0.6537141084656086
+1578,"Guava, common, raw",Fruit,5.4,2.8633983333333335,-2.536601666666667
+1579,"Guava, strawberry, raw",Fruit,5.4,2.8744069841269817,-2.5255930158730187
+1580,"Guava sauce, cooked",Fruit,3.6,1.197106997354497,-2.402893002645503
+1581,"Jackfruit, raw",Fruit,1.5,2.974297491341991,1.474297491341991
+1584,"Jujube (chinese date), dried",Fruit,6.0,11.98149523809524,5.98149523809524
+1585,"Kiwi fruit, raw",Fruit,3.0,4.305617156084655,1.3056171560846552
+1586,"Kumquat, raw",Fruit,6.5,2.3642400952380935,-4.1357599047619065
+1587,"Lemon, raw, without peel",Fruit,2.8,2.8015518095238106,0.0015518095238107321
+1589,"Lemon juice, raw",Fruit,0.3,0.9679807936507953,0.6679807936507953
+1590,"Lemon juice, canned or bottled",Fruit,0.7,1.3099668253968253,0.6099668253968253
+1591,"Lemon juice, frozen",Fruit,0.4,1.0131059920634926,0.6131059920634926
+1592,"Lemon peel, raw",Fruit,10.6,2.6251826190476195,-7.974817380952381
+1593,"Lime, raw",Fruit,2.8,1.5764984126984112,-1.2235015873015886
+1594,"Lime juice, raw",Fruit,0.4,1.002583703703703,0.6025837037037031
+1595,"Lime juice, canned or bottled",Fruit,0.4,1.3855999603174602,0.9855999603174602
+1596,"Lychee (litchi), raw",Fruit,1.3,3.49606611111111,2.1960661111111097
+1597,"Lychee, dried",Fruit,4.6,10.59156801587302,5.991568015873021
+1598,"Loganberry, frozen",Fruit,5.3,3.8394486137566144,-1.4605513862433854
+1599,"Longan, raw",Fruit,1.1,3.1588239285714286,2.0588239285714285
+1601,"Loquat, raw",Fruit,1.7,0.9158643121693113,-0.7841356878306887
+1602,"Mammy-apple, raw",Fruit,3.0,3.162210846560848,0.16221084656084805
+1603,"Mango, raw",Fruit,1.6,2.845879246031748,1.2458792460317478
+1604,"Melon, casaba, raw",Fruit,0.9,2.730160925925924,1.8301609259259242
+1605,"Melon, honeydew, raw",Fruit,0.8,1.482318571428571,0.6823185714285709
+1606,"Melon balls, frozen (cantaloupe and honeydew)",Fruit,0.7,1.7473460846560855,1.0473460846560856
+1610,"Mulberry, raw",Fruit,1.7,3.1452554285714323,1.4452554285714323
+1611,"Nectarine, raw",Fruit,1.7,1.9119552116402119,0.21195521164021192
+1613,"Olive, ripe, canned, small to extra large",Fruit,1.6,2.5763118253968247,0.9763118253968246
+1614,"Olive, ripe, canned, jumbo to super colossal",Fruit,2.5,1.7908573201058204,-0.7091426798941796
+1615,"Orange, california, valencia, raw",Fruit,2.5,2.3226827164502173,-0.1773172835497827
+1616,"Orange, california, navel, raw",Fruit,2.2,1.9893686375661375,-0.2106313624338627
+1617,"Orange, florida, raw",Fruit,2.4,1.651546865079365,-0.7484531349206349
+1618,"Orange, with peel, raw",Fruit,4.5,3.201798888888888,-1.298201111111112
+1619,"Orange juice, raw",Fruit,0.2,1.5372919312169298,1.3372919312169298
+1620,"Orange juice, chilled, includes from concentrate",Fruit,0.3,1.5271758068783066,1.2271758068783065
+1621,"Orange peel, raw",Fruit,10.6,3.5573325132275135,-7.042667486772486
+1622,"Orange grapefruit juice, canned",Fruit,0.1,0.6269300793650788,0.5269300793650789
+1623,"Tangerine (mandarin), raw",Fruit,1.8,2.2214476455026455,0.42144764550264546
+1624,"Tangerine (mandarin) juice, raw",Fruit,0.2,1.415816785714286,1.215816785714286
+1625,"Tangerine (mandarin) juice, canned, sugar added",Fruit,0.2,1.995009603174604,1.7950096031746041
+1628,"Papaya, raw",Fruit,1.7,1.5439365873015873,-0.15606341269841262
+1629,"Papaya nectar, canned",Fruit,0.6,2.1974250529100523,1.5974250529100522
+1630,"Passion fruit, purple, raw",Fruit,10.4,3.3181243783068806,-7.08187562169312
+1631,"Passion fruit juice, purple, raw",Fruit,0.2,1.1141362222222226,0.9141362222222227
+1632,"Passion fruit juice, yellow, raw",Fruit,0.2,2.2863301455026463,2.086330145502646
+1633,"Peach, canned halves or slices, juice pack, solids and liquid",Fruit,1.3,1.0975596957671967,-0.20244030423280335
+1634,"Peach, canned halves or slices, extra light syrup pack, solids and liquid",Fruit,1.0,1.2280683333333342,0.2280683333333342
+1635,"Peach, canned halves or slices, heavy syrup pack, solids and liquid",Fruit,1.3,1.234399788359789,-0.06560021164021101
+1636,"Peach, canned halves or slices, extra heavy syrup pack, solids and liquid",Fruit,1.0,2.111202928571428,1.1112029285714282
+1637,"Peach, spiced, canned whole, heavy syrup pack, solids and liquid",Fruit,1.3,1.2784403306878316,-0.02155966931216846
+1640,"Peach, dried halves, sulphured, uncooked",Fruit,8.2,7.247083531746031,-0.9529164682539681
+1641,"Peach, dried halves, sulphured, cooked, no added sugar",Fruit,2.7,3.068237661375662,0.36823766137566194
+1642,"Peach, dried halves, sulphured, cooked, added sugar",Fruit,2.4,5.1545203571428555,2.7545203571428556
+1643,"Peach, frozen sliced, sweetened",Fruit,1.8,1.8170317724867735,0.017031772486773455
+1644,"Peach nectar, canned",Fruit,0.6,1.4246348730158733,0.8246348730158733
+1645,"Pear, canned halves, juice pack, solids and liquid",Fruit,1.6,0.8610896031746027,-0.7389103968253974
+1646,"Pear, canned, halves, extra light syrup pack, solids and liquid",Fruit,1.6,1.4723380158730164,-0.1276619841269837
+1647,"Pear, canned halves, heavy syrup pack, solids and liquid",Fruit,1.6,1.975630857142857,0.3756308571428568
+1648,"Pear, canned halves, extra heavy syrup pack, solids and liquid",Fruit,1.6,1.7540887830687817,0.1540887830687816
+1649,"Pear, dried halves, sulphured, uncooked",Fruit,7.5,13.831487110028865,6.331487110028865
+1650,"Pear, dried halves, sulphured, cooked, no added sugar",Fruit,6.4,5.779316666666668,-0.6206833333333321
+1651,"Pear, dried halves, sulphured, cooked, added sugar",Fruit,5.8,4.105803333333336,-1.694196666666664
+1652,"Pear nectar, canned",Fruit,0.6,1.1313150052910048,0.5313150052910048
+1653,"Persimmon, japanese, raw",Fruit,3.6,1.6360026984126965,-1.9639973015873036
+1654,"Persimmon, japanese, dried",Fruit,14.5,8.21798960317461,-6.28201039682539
+1656,"Pineapple, frozen chunks, sweetened",Fruit,1.1,1.5473026190476182,0.44730261904761814
+1657,"Pineapple juice, canned, added vitamin C",Fruit,0.2,1.1082237301587308,0.9082237301587308
+1658,"Pineapple juice, frozen concentrate, unsweetened, undiluted",Fruit,0.7,2.4446556111111124,1.7446556111111124
+1659,"Pineapple juice, frozen concentrate, diluted",Fruit,0.2,0.6425068650793648,0.4425068650793648
+1661,"Plantain, yellow raw",Fruit,2.3,5.458148823953823,3.158148823953823
+1662,"Plantain, yellow cooked",Fruit,2.3,3.8552451587301584,1.5552451587301586
+1663,"Plum, canned, purple, water pack, solids and liquid",Fruit,0.9,0.8056002116402112,-0.0943997883597888
+1664,"Plum, canned, purple, juice pack, solids and liquid",Fruit,0.9,1.2237779960317459,0.32377799603174584
+1665,"Plum, canned, purple, heavy syrup pack, solids and liquid",Fruit,0.9,1.3459360952380954,0.4459360952380954
+1666,"Plum, canned, purple, extra heavy syrup pack, solids and liquid",Fruit,1.0,1.6479567486772484,0.6479567486772484
+1667,"Pomegranate, raw",Fruit,4.0,2.0765457142857136,-1.9234542857142864
+1668,"Prickly pear, raw",Fruit,3.6,2.9696192063492037,-0.6303807936507964
+1669,"Prune, canned, heavy syrup pack, solids and liquid",Fruit,3.8,4.378081507936509,0.5780815079365089
+1672,"Prune, dried, cooked, added sugar",Fruit,3.8,4.693731693121697,0.8937316931216968
+1673,"Prune juice, canned",Fruit,1.0,1.474677611111112,0.47467761111111195
+1674,"Pummelo, raw",Fruit,1.0,1.4701909126984114,0.4701909126984114
+1675,"Quince, raw",Fruit,1.9,1.4337533650793661,-0.4662466349206338
+1676,"Raspberry, canned, heavy syrup pack, solids and liquid",Fruit,3.3,1.8910218650793658,-1.408978134920634
+1677,"Raspberry, frozen, sweetened",Fruit,4.4,2.1509853174603175,-2.249014682539683
+1678,"Rhubarb, frozen, uncooked",Fruit,1.8,1.1682016534391535,-0.6317983465608465
+1679,"Rhubarb, frozen, cooked, added sugar",Fruit,2.0,1.2969739708994703,-0.7030260291005297
+1682,"Sapodilla, raw",Fruit,5.3,2.4829862698412692,-2.8170137301587306
+1683,"Sapote, mamey, raw",Fruit,5.4,2.832071111111109,-2.567928888888891
+1684,"Soursop, raw",Fruit,3.3,1.9541558333333338,-1.345844166666666
+1685,"Strawberry, canned, heavy syrup pack, solids and liquid",Fruit,1.7,1.671752222222222,-0.02824777777777787
+1686,"Strawberry, frozen, sweetened, whole",Fruit,1.9,1.9335355952380966,0.03353559523809668
+1687,"Strawberry, frozen, sweetened, sliced",Fruit,1.9,2.9994831587301576,1.0994831587301577
+1688,"Sugar-apple, raw",Fruit,4.4,2.268120825396824,-2.1318791746031764
+1689,"Tamarind, raw",Fruit,5.1,8.025167156084658,2.925167156084658
+1690,"Fruit salad, tropical (pineapple, red and yellow papaya), canned, heavy syrup pack, solids and liquid",Fruit,1.3,1.5145364444444442,0.2145364444444442
+1691,"Watermelon, raw",Fruit,0.4,1.2772292857142864,0.8772292857142864
+1692,"Feijoa, raw",Fruit,6.4,1.8731110846560861,-4.526888915343914
+1693,"Pear, asian, raw",Fruit,3.6,0.9090422486772479,-2.690957751322752
+1694,"Apricot nectar, canned",Fruit,0.6,1.1933892222222227,0.5933892222222227
+1696,"Apple, raw, with skin",Fruit,1.9,1.6551380158730167,-0.24486198412698323
+1697,"Apple, raw, without skin",Fruit,1.3,1.1545628571428577,-0.14543714285714238
+1698,"Apple, raw, without skin, sliced, cooked, boiled",Fruit,0.9,2.019012724867726,1.119012724867726
+1699,"Apple, canned, sweetened, sliced, unheated",Fruit,1.14,2.739167142857142,1.599167142857142
+1700,"Applesauce, canned, unsweetened",Fruit,1.1,0.5043602645502637,-0.5956397354497364
+1701,"Applesauce, canned, sweetened",Fruit,1.16,2.1322486031746046,0.9722486031746047
+1702,"Apricot, dehydrated (low moisture), sulphured, uncooked",Fruit,5.85,10.087467474074076,4.2374674740740765
+1703,"Apricot, dehydrated (low moisture), sulphured, cooked",Fruit,4.56,3.8115970731120727,-0.7484029268879269
+1704,"Banana, raw",Fruit,1.74,3.0313335873015874,1.2913335873015874
+1705,"Blueberry, raw",Fruit,2.59,1.9897394576719585,-0.6002605423280414
+1706,"Blueberry, frozen, unsweetened",Fruit,3.22,2.4276871957671964,-0.7923128042328038
+1707,"Cherry, sour, red, canned, light syrup pack, solids and liquid",Fruit,0.97,1.786836547619049,0.8168365476190491
+1708,"Cherry, sweet, canned, light syrup pack",Fruit,1.5,2.1769916402116434,0.6769916402116434
+1709,"Currant, red and white, raw",Fruit,4.3,1.8586745502645499,-2.4413254497354497
+1710,"Date, domestic, natural and dry",Fruit,8.0,6.741186455026455,-1.2588135449735454
+1711,"Fig, raw",Fruit,2.9,2.259543690476189,-0.6404563095238109
+1712,"Fruit salad (peach, pear, apricot, pineapple, cherry), canned, juice pack, solids and liquid",Fruit,1.06,1.2295603174603182,0.1695603174603182
+1713,"Fruit salad (peach, pear, apricot, pineapple, cherry), canned, light syrup pack, solids and liquid",Fruit,1.13,1.423915079365081,0.2939150793650811
+1714,"Grapefruit, pink, red or white, all areas, raw",Fruit,1.77,1.5845809523809526,-0.18541904761904737
+1715,"Grapefruit, white, all areas, raw",Fruit,1.79,1.8307906878306892,0.040790687830689176
+1716,"Grapefruit juice, canned, no added sugar",Fruit,0.55,2.2312870634920654,1.6812870634920654
+1717,"Grapefruit juice, frozen concentrate, diluted",Fruit,0.48,0.908960079365079,0.42896007936507907
+1718,"Grape, red or green (European type, such as Thompson seedless), adherent skin, raw",Fruit,1.2,1.886453611111112,0.6864536111111121
+1719,"Grape juice, frozen concentrate, sugar and vitamin C added, undiluted",Fruit,0.3,4.266045126984127,3.9660451269841275
+1720,"Grape juice, frozen concentrate, sugar and vitamin C added, diluted",Fruit,0.1,0.6635977142857139,0.5635977142857139
+1721,"Melon, cantaloupe, raw",Fruit,0.69,2.2644491005291014,1.5744491005291015
+1722,"Orange, all commercial varieties, raw",Fruit,1.79,1.8646709259259266,0.07467092592592661
+1723,"Orange juice, canned",Fruit,0.38,1.6014871693121693,1.2214871693121694
+1724,"Orange juice, frozen concentrate, undiluted",Fruit,1.0,5.538383999999996,4.538383999999996
+1725,"Orange juice, frozen concentrate, diluted",Fruit,0.2,0.6157993253968258,0.4157993253968258
+1726,"Tangerine (mandarin), canned, juice pack, solids and liquid",Fruit,0.35,0.8136878571428565,0.46368785714285654
+1727,"Tangerine (mandarin), canned, light syrup pack, solids and liquid",Fruit,0.375,1.2413647301587316,0.8663647301587316
+1728,"Peach, raw",Fruit,1.93,2.0817947592592603,0.15179475925926034
+1729,"Peach, canned halves or slices, water pack, solids and liquid",Fruit,1.3,0.8608172354497358,-0.4391827645502643
+1730,"Peach, canned halves or slices, light syrup pack, solids and liquid",Fruit,1.3,0.9637965238095227,-0.3362034761904773
+1731,"Pear, raw, with skin",Fruit,3.0,1.817331936507937,-1.182668063492063
+1732,"Pear, canned halves, water pack, solids and liquid",Fruit,1.6,0.9442715079365074,-0.6557284920634927
+1733,"Pear, canned halves, light syrup pack, solids and liquid",Fruit,1.6,1.022350322751323,-0.577649677248677
+1734,"Pineapple, raw",Fruit,1.4,1.4933528174603168,0.09335281746031687
+1735,"Pineapple, canned, water pack, solids and liquid",Fruit,0.9,1.1711397222222224,0.2711397222222224
+1736,"Pineapple, canned, juice pack, solids and liquid",Fruit,0.92,1.092431166666667,0.17243116666666702
+1737,"Pineapple, canned, light syrup pack, solids and liquid",Fruit,0.92,0.8248438492063491,-0.09515615079365092
+1738,"Pineapple, canned heavy syrup pack, solids and liquid",Fruit,0.92,1.317158888888889,0.39715888888888895
+1739,"Pineapple, canned, extra heavy syrup pack, solids and liquid",Fruit,0.92,1.311072804232805,0.391072804232805
+1740,"Plum, raw",Fruit,1.6,1.6850804365079368,0.08508043650793673
+1741,"Plum, canned, purple, light syrup pack, solids and liquid",Fruit,0.9,2.0002887698412724,1.1002887698412724
+1742,"Prune, dried, uncooked",Fruit,7.23,6.148089378306881,-1.0819106216931198
+1743,"Prune, dried, cooked, no added sugar",Fruit,5.69,4.0888425925925915,-1.6011574074074089
+1744,"Raisin, golden seedless",Fruit,4.0,14.1838921861472,10.1838921861472
+1745,"Raisin, seedless (sultana)",Fruit,3.61,6.221697275132274,2.6116972751322742
+1746,"Raisin, seeded",Fruit,6.8,5.677425396825401,-1.1225746031745985
+1747,"Raspberry, raw",Fruit,6.5,4.732636190476187,-1.767363809523813
+1748,"Rhubarb, raw",Fruit,1.8,1.6271583333333337,-0.17284166666666634
+1749,"Strawberry, raw",Fruit,2.24,1.5094956084656082,-0.7305043915343921
+1750,"Strawberry, frozen, unsweetened",Fruit,1.57,1.0212146825396824,-0.5487853174603177
+1752,"Apple juice, canned or bottled, added vitamin C",Fruit,0.2,0.9786555555555551,0.778655555555555
+1753,"Apple juice, frozen concentrate, undiluted, added vitamin C",Fruit,0.4,1.1034164126984127,0.7034164126984127
+1754,"Apple juice, frozen concentrate, diluted, added vitamin C",Fruit,0.1,0.6674312037037029,0.5674312037037029
+1982,"Alfalfa seeds, sprouted, raw",Vegetable,1.9,1.918403531746031,0.018403531746031154
+1988,"Artichoke (Globe, French), frozen, unprepared",Vegetable,3.9,2.6567958730158727,-1.2432041269841272
+1989,"Artichoke (Globe, French), frozen, boiled, drained",Vegetable,4.6,3.9726906402116393,-0.6273093597883603
+1990,"Asparagus, raw",Vegetable,2.1,2.0305181746031735,-0.06948182539682657
+1991,"Asparagus, boiled, drained",Vegetable,2.0,2.0816352063492087,0.08163520634920873
+1992,"Asparagus, canned, solids and liquid",Vegetable,1.0,1.3636992857142858,0.3636992857142858
+1993,"Asparagus, frozen, unprepared",Vegetable,1.9,2.0558746798941776,0.1558746798941777
+1994,"Asparagus, frozen, boiled, drained",Vegetable,1.53,1.691910132275132,0.16191013227513196
+1996,"Balsam-pear (bitter gourd, bitter melon), leafy tips, boiled, drained",Vegetable,1.9,2.508692539682539,0.6086925396825391
+1997,"Balsam-pear (bitter gourd, bitter melon), pods, raw",Vegetable,2.8,1.4579668518518512,-1.3420331481481487
+1998,"Balsam-pear (bitter gourd, bitter melon), pods, boiled, drained",Vegetable,2.0,1.7247578439153437,-0.2752421560846563
+1999,"Bamboo shoots, raw",Vegetable,2.2,2.5975005555555537,0.3975005555555535
+2000,"Bamboo shoots, boiled, drained",Vegetable,1.0,1.0084218253968256,0.008421825396825566
+2001,"Beans, kidney, sprouted, raw",Vegetable,1.45,2.386611428571428,0.936611428571428
+2002,"Beans, kidney, sprouted, boiled, drained",Vegetable,0.8,1.773291111111111,0.9732911111111109
+2003,"Beans, lima, raw",Vegetable,4.9,5.097221111111109,0.19722111111110863
+2004,"Beans, lima, boiled, drained",Vegetable,5.4,6.170225251322758,0.7702252513227572
+2005,"Beans, lima, canned, solids and liquid",Vegetable,3.6,3.5665963095238102,-0.03340369047618985
+2006,"Beans, lima (fordhook), frozen, unprepared",Vegetable,5.5,4.879403306878307,-0.6205966931216933
+2007,"Beans, lima (fordhook), frozen, boiled, drained",Vegetable,5.3,5.525251560846558,0.22525156084655862
+2008,"Beans, mung, mature seeds, sprouted, bean sprouts, raw",Vegetable,1.8,2.7887437301587306,0.9887437301587305
+2009,"Beans, mung, mature seeds, sprouted, bean sprouts, boiled, drained",Vegetable,0.8,1.8682739177489167,1.0682739177489167
+2010,"Beans, mung, mature seeds, sprouted, bean sprouts, stir-fried, no fat added",Vegetable,1.9,3.276605582010584,1.3766055820105842
+2011,"Beans, navy, mature seeds, sprouted, raw",Vegetable,1.45,3.8913710449735466,2.441371044973547
+2012,"Beans, navy, mature seeds, sprouted, boiled, drained",Vegetable,0.8,4.389649365079368,3.589649365079368
+2013,"Beans, pinto, immature seeds, frozen, unprepared",Vegetable,5.7,5.25794882876383,-0.4420511712361703
+2014,"Beans, pinto, frozen, boiled, drained",Vegetable,5.4,6.1084458994708974,0.7084458994708971
+2015,"Beans, shellie, canned, solids and liquid",Vegetable,3.4,2.5416333126503114,-0.8583666873496885
+2016,"Beans, snap (Italian, green or yellow), canned, solids and liquid",Vegetable,1.5,1.4913153523328513,-0.008684647667148715
+2017,"Beans, snap (Italian, green or yellow), canned, seasoned, solids and liquid",Vegetable,1.5,1.2708013492063492,-0.22919865079365076
+2018,"Beans, snap (Italian, green or yellow), frozen, unprepared",Vegetable,2.6,2.6896923174603176,0.08969231746031747
+2019,"Beans, snap (Italian, green or yellow), frozen, boiled, drained",Vegetable,3.0,2.963950079365078,-0.03604992063492185
+2020,"Beets, canned, solids and liquid",Vegetable,1.2,1.6925167724867725,0.4925167724867725
+2021,"Beet greens, raw",Vegetable,3.7,2.2280932619047618,-1.4719067380952384
+2022,"Beet greens, boiled, drained",Vegetable,2.9,2.2607481269841276,-0.6392518730158723
+2023,"Broadbeans (fava beans), fresh, raw",Vegetable,4.2,3.909516961640214,-0.29048303835978606
+2024,"Broadbeans (fava beans), fresh, boiled, drained",Vegetable,3.6,2.531707857142857,-1.068292142857143
+2025,"Broccoli, frozen, spears, unprepared",Vegetable,2.14,2.8559995899470887,0.7159995899470886
+2026,"Broccoli, frozen, spears, boiled, drained",Vegetable,2.33,2.6101330026455027,0.28013300264550267
+2027,"Brussels sprouts, frozen, unprepared",Vegetable,3.8,3.221707571428573,-0.578292428571427
+2028,"Brussels sprouts, frozen, boiled, drained",Vegetable,4.1,3.745305820105822,-0.3546941798941776
+2029,"Burdock root, raw",Vegetable,3.3,2.7106057698412704,-0.5893942301587294
+2030,"Burdock root, boiled, drained",Vegetable,1.8,2.0598604365079365,0.25986043650793644
+2034,"Cabbage, red, raw",Vegetable,2.1,2.45169365079365,0.3516936507936501
+2035,"Cabbage, red, boiled, drained",Vegetable,2.6,2.5557979629629632,-0.044202037037036845
+2036,"Cabbage, savoy, raw",Vegetable,3.1,2.87821123280423,-0.22178876719577012
+2037,"Cabbage, savoy, boiled, drained",Vegetable,2.8,2.692063941798942,-0.10793605820105778
+2038,"Bok choy, pak-choi, raw",Vegetable,1.0,1.0141948412698416,0.014194841269841607
+2039,"Bok choy, pak-choi, boiled drained",Vegetable,1.0,1.2287686507936506,0.2287686507936506
+2040,"Cabbage, Chinese (pe-tsai), raw",Vegetable,1.2,1.8699285317460317,0.6699285317460317
+2041,"Cabbage, Chinese (pe-tsai), boiled, drained",Vegetable,1.7,1.0079488095238098,-0.6920511904761901
+2042,"Cardoon, raw",Vegetable,1.6,1.7628226587301583,0.16282265873015822
+2043,"Cardoon, boiled, drained",Vegetable,1.7,1.6909157010582012,-0.00908429894179874
+2044,"Carrot, canned, solids and liquid",Vegetable,1.8,1.1101118253968256,-0.6898881746031744
+2045,"Cassava (manioc), raw",Vegetable,1.8,8.156597142857146,6.356597142857146
+2046,"Cauliflower, boiled, drained",Vegetable,2.3,1.912478121693121,-0.3875218783068788
+2047,"Cauliflower, frozen, unprepared",Vegetable,2.3,2.26011119047619,-0.03988880952380969
+2048,"Cauliflower, frozen, boiled, drained",Vegetable,2.7,1.8766410846560826,-0.8233589153439176
+2049,"Celeriac, raw",Vegetable,1.8,3.449490714285714,1.649490714285714
+2050,"Celeriac, boiled, drained",Vegetable,1.2,2.000936653439152,0.800936653439152
+2051,"Celtuce, raw",Vegetable,1.7,0.9402823544973544,-0.7597176455026455
+2052,"Chard, swiss, raw",Vegetable,1.6,2.157317777777778,0.557317777777778
+2053,"Chard, swiss, boiled, drained",Vegetable,2.1,1.9593464285714268,-0.14065357142857327
+2054,"Chayote, fruit, raw",Vegetable,1.7,1.5293822089947082,-0.17061779100529173
+2055,"Chayote, fruit, boiled, drained",Vegetable,2.8,1.5270924915824924,-1.2729075084175074
+2056,"Belgium endive (chicory, witloof), raw",Vegetable,3.1,1.3940580820105835,-1.7059419179894166
+2057,"Chicory greens (cichorium intybus), raw",Vegetable,4.0,2.134796194444444,-1.8652038055555562
+2058,"Chicory roots (cichorium intybus), raw",Vegetable,1.5,2.7957196719576713,1.2957196719576713
+2059,"Chives, raw",Vegetable,2.5,2.7128471428571412,0.21284714285714124
+2060,"Chrysanthemum, garland, raw",Vegetable,3.0,2.497032738095236,-0.502967261904764
+2061,"Chrysanthemum, garland, boiled, drained",Vegetable,2.3,2.183371018518519,-0.11662898148148093
+2062,"Coleslaw (cabbage salad), with dressing, homemade",Vegetable,1.5,2.456920395502647,0.9569203955026468
+2063,"Collards, raw",Vegetable,4.0,2.561933781033782,-1.4380662189662181
+2064,"Collards, boiled, drained",Vegetable,4.0,3.4971962433862442,-0.5028037566137558
+2065,"Collards, frozen, unprepared",Vegetable,3.6,3.1264015211640204,-0.4735984788359797
+2066,"Collards, frozen, boiled, drained",Vegetable,2.8,2.8701896349206333,0.07018963492063346
+2067,"Coriander (cilantro), raw",Vegetable,2.8,1.7949945873015885,-1.0050054126984114
+2068,"Corn, sweet, yellow, on or off the cob, boiled, drained",Vegetable,2.4,3.6040670291005314,1.2040670291005315
+2069,"Corn, sweet, canned, brine pack, solids and liquid",Vegetable,1.7,1.9792946825396824,0.2792946825396825
+2070,"Corn, sweet, canned, brine pack, drained solids",Vegetable,2.0,2.9997629126984138,0.9997629126984138
+2071,"Corn, sweet, frozen, kernels on the cob, boiled, drained",Vegetable,2.8,3.1244445714285716,0.32444457142857175
+2072,"Corn with red or green peppers, canned, solids and liquid",Vegetable,3.47,1.8788112804232788,-1.5911887195767214
+2074,"Cowpeas (black-eyed peas), immature seeds, raw",Vegetable,5.0,3.1473989761904786,-1.8526010238095214
+2075,"Cowpeas (black-eyed peas), immature seeds, boiled, drained",Vegetable,5.0,3.872942957671956,-1.127057042328044
+2076,"Cowpeas (black-eyed peas), immature seeds, frozen, unprepared",Vegetable,5.0,8.553586746031748,3.5535867460317476
+2077,"Cowpeas (black-eyed peas), immature seeds, frozen, boiled, drained",Vegetable,6.4,7.234276984126985,0.8342769841269844
+2078,"Cowpeas, young pods with seeds, raw",Vegetable,3.3,3.8973340343915357,0.5973340343915359
+2084,"Cress, garden, raw",Vegetable,1.1,3.3999892328042325,2.2999892328042324
+2085,"Cress, garden, boiled, drained",Vegetable,0.7,1.5856314219576721,0.8856314219576722
+2086,"Dandelion greens, raw",Vegetable,3.5,4.025859562770564,0.525859562770564
+2087,"Dandelion greens, boiled, drained",Vegetable,2.9,3.288236428571428,0.38823642857142815
+2088,"Eggplant (aubergine, brinjal), raw",Vegetable,3.0,1.4627321825396826,-1.5372678174603174
+2089,"Eggplant (aubergine, brinjal), boiled, drained",Vegetable,2.5,2.217560978835979,-0.28243902116402086
+2090,"Escarole or endive (cichorium endivia), raw",Vegetable,3.1,1.8386711495911507,-1.2613288504088493
+2091,"Ginger root, raw",Vegetable,2.0,1.8442763465608474,-0.15572365343915262
+2092,"Gourd, white flowered (calabash gourd), raw",Vegetable,0.5,1.182611349206349,0.682611349206349
+2093,"Gourd, white flowered (calabash gourd), boiled, drained",Vegetable,1.2,1.1331961111111104,-0.06680388888888955
+2094,"Gourd, dishcloth (towelgourd), raw",Vegetable,1.1,1.9642766269841256,0.8642766269841256
+2095,"Gourd, dishcloth (towelgourd), boiled, drained",Vegetable,2.9,2.1053242063492097,-0.7946757936507902
+2096,"Drumstick (horseradish-tree, moringa), leaves, raw",Vegetable,2.0,2.625849087301587,0.625849087301587
+2097,"Drumstick (horseradish-tree, moringa), leaves, boiled, drained",Vegetable,2.0,2.367134161375663,0.3671341613756631
+2098,"Beans, hyacinth, immature seeds, raw",Vegetable,3.3,2.2663925396825406,-1.0336074603174592
+2100,"Jerusalem artichoke (sunchoke), raw",Vegetable,1.6,1.9920762447089941,0.39207624470899405
+2104,"Jute, potherb, boiled, drained",Vegetable,2.0,3.491887285714287,1.491887285714287
+2105,"Kale, boiled, drained",Vegetable,4.0,2.444879206349204,-1.5551207936507958
+2106,"Kale, frozen, unprepared",Vegetable,2.0,2.57968831746032,0.5796883174603198
+2107,"Kale, frozen, boiled, drained",Vegetable,2.3,2.444879206349204,0.14487920634920437
+2108,Kanpyo (dried gourd strips),Vegetable,9.8,11.473163762698421,1.6731637626984206
+2109,"Kohlrabi, raw",Vegetable,3.6,2.5732974365079366,-1.0267025634920635
+2110,"Kohlrabi, boiled, drained",Vegetable,1.1,2.002503227513227,0.9025032275132268
+2111,"Lambsquarters, raw",Vegetable,4.0,3.23010119047619,-0.7698988095238102
+2112,"Lambsquarters, boiled, drained",Vegetable,2.1,2.5007429894179887,0.4007429894179886
+2113,"Lentils, sprouted, raw",Vegetable,1.45,6.04512974867725,4.59512974867725
+2114,"Lentils, sprouted, stir-fried, no fat added",Vegetable,1.9,3.471025793650788,1.5710257936507879
+2115,"Lettuce, butterhead (Boston, bibb)",Vegetable,1.1,1.0446911904761904,-0.05530880952380968
+2116,"Lettuce, cos or romaine",Vegetable,2.1,1.3705143386243388,-0.7294856613756613
+2117,"Lettuce, looseleaf",Vegetable,1.3,1.3264751851851855,0.026475185185185435
+2118,"Lotus root, raw",Vegetable,4.9,2.7610611807081775,-2.138938819291823
+2119,"Lotus root, boiled, drained",Vegetable,3.1,3.337065687830689,0.2370656878306887
+2123,"Mushroom, boiled, drained",Vegetable,2.2,2.595030656491655,0.39503065649165503
+2124,"Mushroom, shiitake, dried",Vegetable,11.5,18.426537142857125,6.926537142857125
+2125,"Mushroom, shiitake, cooked",Vegetable,2.1,2.8065339947089942,0.7065339947089941
+2126,"Mustard greens, raw",Vegetable,3.2,2.2432526984126993,-0.9567473015873009
+2127,"Mustard greens, boiled, drained",Vegetable,2.0,2.1521325396825395,0.15213253968253948
+2128,"Mustard greens, frozen, unprepared",Vegetable,3.3,2.2949622222222215,-1.0050377777777784
+2129,"Mustard greens, frozen, boiled, drained",Vegetable,2.8,2.1013232989417987,-0.6986767010582011
+2130,"Mustard spinach (tendergreen), raw",Vegetable,2.8,1.8091390956450937,-0.9908609043549061
+2131,"Mustard spinach (tendergreen), boiled, drained",Vegetable,2.0,1.6289498677248693,-0.37105013227513073
+2132,"New Zealand spinach, raw",Vegetable,1.5,1.7848183333333334,0.2848183333333334
+2133,"New Zealand spinach, boiled, drained",Vegetable,1.4,1.326507407407407,-0.07349259259259289
+2134,"Okra (gumbo), raw",Vegetable,3.2,2.479972444444444,-0.7200275555555562
+2135,"Okra (gumbo), boiled, drained",Vegetable,2.5,2.278438023809522,-0.22156197619047813
+2136,"Okra (gumbo), frozen, unprepared",Vegetable,2.2,2.4448135978835963,0.24481359788359613
+2137,"Okra (gumbo), frozen, boiled, drained",Vegetable,2.1,2.2719014766714754,0.17190147667147526
+2138,"Onion, dehydrated flakes",Vegetable,9.2,10.904767513227517,1.7047675132275177
+2139,"Onion, canned, solids and liquid",Vegetable,1.2,1.661618849206349,0.4616188492063491
+2140,"Onion, frozen, chopped, unprepared",Vegetable,1.8,1.4696036111111113,-0.3303963888888888
+2141,"Onion, frozen, chopped, boiled, drained",Vegetable,1.8,1.5624632142857149,-0.23753678571428516
+2142,"Onion, frozen, whole, unprepared",Vegetable,1.7,1.7500430555555548,0.05004305555555488
+2143,"Onion, frozen, whole, boiled, drained",Vegetable,1.4,1.431898055555555,0.03189805555555503
+2144,"Onion, spring (green) or scallion (includes tops and bulb), raw",Vegetable,2.6,3.198552118344619,0.5985521183446187
+2145,"Onion, Welsh, raw",Vegetable,2.4,2.660175913419912,0.260175913419912
+2146,"Peas, edible-podded (snow peas), boiled, drained",Vegetable,2.8,2.639030582010581,-0.16096941798941877
+2147,"Peas, edible-podded (snow peas), frozen, unprepared",Vegetable,3.1,2.901718730158728,-0.19828126984127215
+2148,"Peas, edible-podded (snow peas), frozen, boiled, drained",Vegetable,3.1,3.095466761904765,-0.0045332380952349816
+2149,"Peas, green, canned, solids and liquid",Vegetable,3.3,3.276429396825396,-0.02357060317460391
+2150,"Peas, green, canned, seasoned, solids and liquid",Vegetable,2.0,3.3840423544973572,1.3840423544973572
+2151,"Peas, green, frozen, unprepared",Vegetable,4.5,3.9599408994709,-0.5400591005291
+2152,"Peas, mature seeds, sprouted, raw",Vegetable,1.45,7.349642539682532,5.899642539682532
+2153,"Peas, mature seeds, sprouted, boiled, drained",Vegetable,0.8,4.918460925324676,4.118460925324676
+2154,"Peas and carrots, canned, solids and liquid",Vegetable,2.0,2.781533783068782,0.7815337830687819
+2155,"Peas and carrots, frozen, unprepared",Vegetable,3.4,3.533682952380956,0.13368295238095618
+2156,"Peas and carrots, frozen, boiled, drained",Vegetable,3.1,3.4634807169312207,0.36348071693122064
+2157,"Peas and onions, canned, solids and liquid",Vegetable,2.3,3.5425670582010595,1.2425670582010597
+2158,"Peas and onions, frozen, unprepared",Vegetable,3.5,3.606036984126985,0.10603698412698481
+2159,"Peas and onions, frozen, boiled, drained",Vegetable,2.2,2.546978735449737,0.3469787354497367
+2160,"Pepper, hot chili, red or green, canned, solids and liquid",Vegetable,1.3,2.2145144444444456,0.9145144444444455
+2161,"Pepper, sweet, green, canned, solids and liquid",Vegetable,1.2,1.3922051190476186,0.1922051190476186
+2162,"Peas, pigeon, raw",Vegetable,5.1,7.402549722222223,2.3025497222222233
+2163,"Peas, pigeon, boiled, drained",Vegetable,4.2,5.577838412698411,1.3778384126984111
+2164,Poi,Vegetable,0.4,2.835214576719578,2.435214576719578
+2165,"Pokeberry shoots, raw",Vegetable,1.7,2.0105922539682544,0.3105922539682544
+2166,"Pokeberry shoots, boiled, drained",Vegetable,1.5,1.8085486666666675,0.30854866666666747
+2167,"Potato, boiled with skin, skin only",Vegetable,3.3,3.5250259206349224,0.22502592063492255
+2168,"Potato, hashed-brown, homemade",Vegetable,3.2,3.40819714814815,0.20819714814814994
+2169,"Potato, mashed, homemade, prepared with whole milk and margarine",Vegetable,1.5,1.6198487222222218,0.11984872222222176
+2170,"Potato, scalloped, homemade, with butter",Vegetable,1.9,2.299235611111112,0.39923561111111194
+2171,"Potato, au gratin, homemade, with butter",Vegetable,1.8,4.3239144947089985,2.5239144947089986
+2172,"Potato, canned, solids and liquid",Vegetable,1.4,2.0564040608465586,0.6564040608465587
+2173,"Potato, mashed, dehydrated, granules without milk, unprepared",Vegetable,7.1,9.378484312169302,2.2784843121693026
+2174,"Potato, mashed, dehydrated, granules without milk, whole milk and butter added",Vegetable,2.2,1.9777731891534396,-0.2222268108465606
+2175,"Potato, mashed, dehydrated, granules with milk, unprepared",Vegetable,6.6,13.576984550264548,6.9769845502645484
+2176,"Potato, mashed, dehydrated, granules with milk, water and margarine added",Vegetable,1.3,1.8968042037037025,0.5968042037037025
+2177,"Potato, au gratin, dry mix, unprepared",Vegetable,4.1,22.346932711640207,18.246932711640206
+2178,"Potato, au gratin, dry mix, prepared with water, whole milk and butter",Vegetable,0.9,1.2082501865079371,0.3082501865079371
+2179,"Potato, hashed brown, frozen, with butter sauce, unprepared",Vegetable,2.9,4.514679156084656,1.6146791560846565
+2180,"Potato, hashed brown, frozen, with butter sauce, prepared",Vegetable,3.8,2.4847584559884583,-1.3152415440115415
+2181,"Potato, O'brien, frozen, unprepared",Vegetable,1.9,1.751134488095237,-0.14886551190476283
+2182,"Potato, O'brien, frozen, prepared",Vegetable,1.7,3.412054563492062,1.7120545634920619
+2183,"Potato, whole, peeled, frozen, unprepared",Vegetable,1.2,2.365697325396826,1.165697325396826
+2184,"Potato, whole, frozen, boiled, drained",Vegetable,1.4,1.6750491428571426,0.27504914285714266
+2185,"Potato, french-fried, frozen, restaurant prepared, fried in vegetable oil and animal fat",Vegetable,3.25,3.72723436507937,0.47723436507937
+2186,"Potato, french-fried, frozen, extruded, unprepared",Vegetable,2.9,2.775637380952383,-0.12436261904761681
+2187,"Potato salad, homemade",Vegetable,1.3,2.721215539682539,1.421215539682539
+2189,"Pumpkin flowers, boiled, drained",Vegetable,0.9,1.4364459920634913,0.5364459920634913
+2191,"Pumpkin leaves, boiled, drained",Vegetable,2.7,2.404754436507937,-0.2952455634920632
+2192,"Pumpkin, canned",Vegetable,2.9,3.1587062265512253,0.25870622655122544
+2193,"Pumpkin pie mix, canned",Vegetable,8.3,3.3561797619047615,-4.943820238095239
+2196,"Radish, oriental (daikon), raw",Vegetable,1.6,1.0833985582010583,-0.5166014417989417
+2197,"Radish, oriental (daikon), boiled, drained",Vegetable,1.6,1.0584910978835982,-0.5415089021164019
+2198,"Radish, oriental (daikon), dried",Vegetable,23.9,13.407748529629618,-10.49225147037038
+2199,"Salsify (oysterplant, vegetable oyster), raw",Vegetable,3.3,3.4129113571428618,0.11291135714286193
+2200,"Salsify (oysterplant, vegetable oyster), boiled, drained",Vegetable,3.1,3.1022076878306897,0.0022076878306895864
+2201,"Sauerkraut, canned, solids and liquid",Vegetable,2.9,1.590866917989417,-1.3091330820105829
+2202,"Seaweed, agar, raw",Vegetable,0.5,0.9174772486772486,0.41747724867724856
+2203,"Seaweed, irishmoss, raw",Vegetable,1.3,3.866910185185181,2.566910185185181
+2204,"Seaweed, kelp (kombu, tangle), raw",Vegetable,1.3,3.034937275132276,1.7349372751322758
+2205,"Seaweed, dulse (laver, nori), raw",Vegetable,0.3,1.9408715608465597,1.6408715608465596
+2208,"Soybeans, green (edamame), raw",Vegetable,4.2,3.459458730158731,-0.7405412698412692
+2209,"Soybeans, green (edamame), boiled, drained",Vegetable,4.2,4.036288809523809,-0.16371119047619143
+2210,"Soybeans, mature seeds, sprouted, bean sprouts, raw",Vegetable,1.1,2.8297819312169294,1.7297819312169294
+2211,"Soybeans, mature seeds, sprouted, bean sprouts, steamed",Vegetable,0.8,2.5057969179894153,1.7057969179894152
+2212,"Soybeans, mature seeds, sprouted, bean sprouts, stir-fried, no fat added",Vegetable,0.8,3.363444616402121,2.563444616402121
+2213,"Spinach, raw",Vegetable,2.2,2.1190037566137567,-0.08099624338624345
+2214,"Spinach, boiled, drained",Vegetable,2.4,2.253979642857142,-0.146020357142858
+2215,"Spinach, canned, solids and liquid",Vegetable,1.6,2.004062089947089,0.40406208994708903
+2216,"Spinach, frozen, unprepared",Vegetable,2.9,2.2919719444444424,-0.6080280555555575
+2217,"Spinach, frozen, boiled, drained",Vegetable,3.7,3.079858134920633,-0.6201418650793671
+2218,"Squash, summer, crookneck, raw",Vegetable,1.0,1.0171153703703701,0.017115370370370142
+2219,"Squash, summer, crookneck, boiled, drained",Vegetable,1.1,1.6661846825396827,0.5661846825396826
+2220,"Squash, summer, crookneck, canned, drained solids",Vegetable,1.4,1.0738816402116396,-0.32611835978836035
+2221,"Squash, summer, crookneck, frozen, unprepared",Vegetable,1.2,1.711175502645502,0.511175502645502
+2222,"Squash, summer, crookneck, frozen, boiled, drained",Vegetable,1.4,2.1081807883597885,0.7081807883597886
+2223,"Squash, summer, scallop, raw",Vegetable,1.2,2.003082354497354,0.8030823544973542
+2224,"Squash, summer, scallop, boiled, drained",Vegetable,1.9,1.4701246296296302,-0.4298753703703697
+2225,"Squash, summer, zucchini, raw",Vegetable,1.0,1.2619398677248679,0.2619398677248679
+2226,"Squash, summer, zucchini, boiled, drained",Vegetable,1.0,1.349561785714287,0.349561785714287
+2227,"Squash, summer, zucchini, frozen, unprepared",Vegetable,1.3,1.324213169793171,0.024213169793170897
+2228,"Squash, summer, zucchini, frozen, boiled, drained",Vegetable,1.3,1.4894041390091395,0.18940413900913944
+2230,"Succotash, raw",Vegetable,3.8,4.567264623015872,0.7672646230158726
+2231,"Succotash, boiled, drained",Vegetable,4.5,4.289470582010581,-0.21052941798941927
+2232,"Succotash, canned with cream style corn",Vegetable,3.0,2.7245921018518517,-0.27540789814814826
+2233,"Succotash, canned with whole kernel corn, solids and liquid",Vegetable,2.6,3.546990100529102,0.9469901005291019
+2234,"Succotash, frozen, unprepared",Vegetable,4.0,3.9005338968253938,-0.09946610317460625
+2235,"Succotash, frozen, boiled, drained",Vegetable,4.1,4.175932328042326,0.07593232804232652
+2236,"Swamp cabbage (skunk cabbage, water convulvolus), raw",Vegetable,2.1,1.9998179021164004,-0.10018209788359966
+2237,"Swamp cabbage (skunk cabbage, water convulvolus), boiled, drained",Vegetable,1.9,1.9736798412698426,0.07367984126984273
+2238,"Sweet potato leaves, raw",Vegetable,5.3,2.780769365079366,-2.5192306349206337
+2239,"Sweet potato leaves, steamed",Vegetable,1.9,2.209006587301585,0.30900658730158526
+2240,"Sweet potato, raw",Vegetable,3.0,2.280621150793651,-0.7193788492063491
+2241,"Sweet potato, baked, skin removed after baking",Vegetable,3.3,2.4445076058201036,-0.8554923941798962
+2242,"Sweet potato, boiled without skin",Vegetable,2.5,2.4481729761904742,-0.05182702380952575
+2243,"Sweet potato, canned, vacuum pack",Vegetable,1.8,2.488969634920636,0.688969634920636
+2244,"Sweet potato, canned, mashed",Vegetable,1.7,1.9789162765752772,0.2789162765752773
+2245,"Sweet potato, frozen, unprepared",Vegetable,1.7,1.9942284285714302,0.2942284285714303
+2246,"Sweet potato, frozen, baked",Vegetable,1.8,1.973327645502644,0.173327645502644
+2247,"Taro, raw",Vegetable,4.1,4.067033015873018,-0.032966984126981735
+2248,"Taro, cooked",Vegetable,5.1,3.4684065529100545,-1.6315934470899451
+2249,"Taro leaves, raw",Vegetable,3.7,2.167819232804233,-1.5321807671957672
+2250,"Taro leaves, steamed",Vegetable,2.0,1.8573764338624323,-0.14262356613756766
+2255,"Tomato, green, raw",Vegetable,1.1,2.1999644682539694,1.0999644682539693
+2258,"Tomato products, canned, paste, unsalted",Vegetable,4.1,4.552572896825396,0.45257289682539614
+2259,"Tomato products, canned, puree, unsalted",Vegetable,1.9,2.034999076719574,0.1349990767195739
+2260,Tomato powder,Vegetable,16.5,18.140518646031726,1.640518646031726
+2261,"Tomato products, canned, sauce, with onions",Vegetable,1.8,2.380214203703703,0.5802142037037028
+2262,"Turnip, boiled, drained",Vegetable,2.0,1.660354653679654,-0.33964534632034593
+2263,"Turnip greens, raw",Vegetable,3.2,3.1600597883597885,-0.039940211640211665
+2264,"Turnip greens, boiled, drained",Vegetable,3.5,2.594593743386242,-0.905406256613758
+2265,"Turnip greens, canned, solids and liquid",Vegetable,1.7,1.1689697619047619,-0.5310302380952381
+2266,"Turnip greens, frozen, unprepared",Vegetable,2.5,1.9314618783068795,-0.5685381216931205
+2267,"Turnip greens, frozen, boiled, drained",Vegetable,3.4,2.935469708994709,-0.46453029100529086
+2268,"Turnip greens and turnips, frozen, unprepared",Vegetable,2.4,2.361025251322751,-0.038974748677248705
+2269,"Turnip greens and turnips, frozen, boiled, drained",Vegetable,3.1,2.3376410052910046,-0.7623589947089955
+2270,"Vegetables, mixed, canned, solids and liquid",Vegetable,3.8,2.461362777777778,-1.3386372222222218
+2271,"Vegetables, mixed, frozen, unprepared",Vegetable,4.0,3.5933963677248677,-0.4066036322751323
+2272,"Vegetables, mixed, frozen, boiled, drained",Vegetable,2.9,3.8317228809523796,0.9317228809523797
+2274,"Waterchestnuts, Chinese, raw",Vegetable,3.0,3.6929964814814835,0.6929964814814835
+2275,"Waterchestnuts, Chinese, canned, solids and liquid",Vegetable,2.5,1.7214576058201059,-0.7785423941798941
+2276,"Watercress, raw",Vegetable,0.5,1.4375252380952384,0.9375252380952384
+2277,"Waxgourd (Chinese preserving melon), raw",Vegetable,2.9,0.997833582251082,-1.902166417748918
+2278,"Waxgourd (Chinese preserving melon), boiled, drained",Vegetable,1.0,1.71579275132275,0.71579275132275
+2283,"Yam, raw",Vegetable,4.1,3.434879603174605,-0.6651203968253947
+2284,"Yam, boiled, drained or baked",Vegetable,3.9,4.2299811904761935,0.32998119047619356
+2285,"Yambean (jicama), tuber, raw",Vegetable,4.9,1.526110661375661,-3.3738893386243394
+2289,"Chives, freeze-dried",Vegetable,26.2,19.444561640211646,-6.755438359788354
+2290,"Dock (sorrel), raw",Vegetable,2.9,1.737995171957671,-1.162004828042329
+2291,"Dock (sorrel), boiled, drained",Vegetable,2.6,1.783937023809524,-0.8160629761904761
+2293,"Drumstick (horseradish-tree, moringa), pods, raw",Vegetable,3.2,2.5701604497354507,-0.6298395502645495
+2294,"Drumstick (horseradish-tree, moringa), pods, boiled, drained",Vegetable,4.2,2.691516920634922,-1.508483079365078
+2295,"Kale, scotch, raw",Vegetable,1.7,4.036703333333337,2.336703333333337
+2296,"Kale, scotch, boiled, drained",Vegetable,1.2,2.581966619047619,1.381966619047619
+2297,"Leeks (bulb and lower-leaf portion), freeze-dried",Vegetable,10.4,23.114455537037042,12.714455537037042
+2298,"Parsley, freeze-dried",Vegetable,32.7,27.707427777777763,-4.99257222222224
+2299,"Beans, mung, mature seeds, sprouted, bean sprouts, canned, drained",Vegetable,0.8,0.9059619047619049,0.10596190476190481
+2300,"Pepper, sweet, green, freeze-dried",Vegetable,21.3,20.718762757142848,-0.5812372428571528
+2301,"Radish, white icicle, raw",Vegetable,1.4,0.9030221428571429,-0.496977857142857
+2302,"Shallot, freeze-dried",Vegetable,15.7,12.339528650793655,-3.3604713492063443
+2303,"Squash, summer, all varieties, raw",Vegetable,1.1,1.5159114405964413,0.41591144059644125
+2304,"Squash, summer, all varieties, boiled, drained",Vegetable,1.4,1.5309389285714272,0.1309389285714273
+2305,"Squash, winter, all varieties, raw",Vegetable,1.5,2.028455873015873,0.528455873015873
+2306,"Squash, winter, all varieties, baked",Vegetable,2.8,2.428428650793652,-0.3715713492063477
+2307,"Sweet potato, canned, syrup pack, solids and liquid",Vegetable,2.5,2.491703227513229,-0.008296772486771076
+2308,"Sweet potato, canned, syrup pack, drained solids",Vegetable,3.0,5.372384960317465,2.372384960317465
+2309,"Tomato products, canned, sauce, spanish style",Vegetable,1.4,2.397728809523811,0.997728809523811
+2310,"Beans, pinto, mature seeds, sprouted, raw",Vegetable,1.45,3.976767566137569,2.5267675661375693
+2311,"Beans, pinto, mature seeds, sprouted, boiled, drained",Vegetable,0.8,2.2304978492063503,1.4304978492063503
+2312,"Carrot juice, canned",Vegetable,0.8,1.8220915873015873,1.0220915873015872
+2313,"Corn pudding , homemade",Vegetable,1.2,5.99890948412698,4.7989094841269795
+2314,"Potato, mashed, homemade, prepared with whole milk",Vegetable,1.5,1.7453710436507932,0.2453710436507932
+2315,"Spinach souffle, homemade",Vegetable,0.95,3.7815408333333327,2.8315408333333325
+2316,"Sweet potato, cooked, candied, homemade",Vegetable,2.1,3.154031256613757,1.054031256613757
+2317,"Tomato, red, ripe, stewed (scalloped with breadcrumbs)",Vegetable,1.7,2.1099880224867715,0.4099880224867716
+2318,"Seaweed, agar, dried",Vegetable,7.7,10.157079100529103,2.4570791005291026
+2319,"Seaweed, spirulina, raw",Vegetable,0.4,0.8466534559884564,0.4466534559884564
+2320,"Seaweed, spirulina, dried",Vegetable,3.6,14.972978162433865,11.372978162433865
+2321,"Seaweed, wakame, raw",Vegetable,0.5,3.958347952380956,3.458347952380956
+2322,"Pepper, hot chili, red or green, raw",Vegetable,1.5,2.442923756613757,0.9429237566137569
+2323,"Potato, O'brien, homemade",Vegetable,1.21,2.108644806878307,0.8986448068783068
+2324,"Potato pancake, homemade",Vegetable,3.3,5.185348095238099,1.8853480952380988
+2325,"Radish seeds, sprouted, with seed, raw",Vegetable,2.5,2.1263473730158733,-0.3736526269841267
+2326,"Shallot, raw",Vegetable,2.09,3.2204012063492073,1.1304012063492075
+2327,"Artichoke (Globe, French), boiled, drained, with salt",Vegetable,5.7,3.4928516904761895,-2.2071483095238107
+2328,"Beans, snap (Italian, green or yellow), frozen, boiled, with salt",Vegetable,3.0,2.838671384078882,-0.1613286159211178
+2330,"Beans, snap, yellow, frozen, boiled, with salt",Vegetable,3.0,2.8890847486772464,-0.1109152513227536
+2331,"Broccoli, frozen, spears, boiled, drained, with salt",Vegetable,2.33,2.8906266428571397,0.5606266428571396
+2332,"Collards, boiled, drained, with salt",Vegetable,4.0,3.4415528148148162,-0.5584471851851838
+2333,"Cowpeas (black-eyed peas), immature seeds, boiled, drained, with salt",Vegetable,5.0,3.9774163492063463,-1.0225836507936537
+2335,"Potato, mashed, dehydrated, granules without milk, prepared with whole milk and margarine",Vegetable,2.2,2.0373176111111095,-0.16268238888889064
+2336,"Potato, mashed, homemade, prepared with whole milk and butter",Vegetable,1.5,1.4404436481481468,-0.05955635185185315
+2337,"Pickles, cucumber, sweet",Vegetable,1.0,2.30851689153439,1.3085168915343899
+2338,"Pickles, cucumber, sour",Vegetable,1.2,1.570586547619048,0.37058654761904797
+2339,"Pickle relish, hot dog",Vegetable,1.5,4.269151322751326,2.769151322751326
+2340,"Pickle relish, sweet",Vegetable,1.1,2.3880793888888894,1.2880793888888893
+2341,"Pickles, cucumber, sour, low sodium",Vegetable,1.2,1.570586547619048,0.37058654761904797
+2342,"Pickles, cucumber, sweet, low sodium",Vegetable,1.1,2.345475515873015,1.2454755158730149
+2343,"Mushroom, enoki, raw",Vegetable,2.7,2.9855526296296295,0.28555262962962935
+2344,"Pepper, sweet, yellow, raw",Vegetable,0.9,1.7549530555555555,0.8549530555555555
+2345,"Radicchio, raw",Vegetable,0.9,2.214885317460318,1.314885317460318
+2346,"Squash, summer, zucchini, baby, raw",Vegetable,1.1,2.3261203968253956,1.2261203968253955
+2347,"Tomatillo, raw",Vegetable,1.9,1.872850531505533,-0.027149468494466866
+2348,"Tomato, sun-dried",Vegetable,12.3,31.637694461904733,19.337694461904732
+2349,"Tomato, sun-dried, packed in oil, drained",Vegetable,5.8,4.63587504884005,-1.16412495115995
+2350,"Fennel, bulb, raw",Vegetable,3.1,2.5118676936026936,-0.5881323063973065
+2351,"Pickle relish, hamburger",Vegetable,3.2,3.171237592592594,-0.028762407407405988
+2352,"Arugula, raw",Vegetable,1.6,2.0021363095238094,0.4021363095238093
+2353,"Carrot, baby, raw",Vegetable,2.9,1.8739766666666677,-1.0260233333333322
+2354,"Hearts of palm, canned",Vegetable,2.4,2.982643108465609,0.582643108465609
+2355,"Pepper, hot chili, red, sun-dried",Vegetable,28.7,14.205228822751332,-14.494771177248667
+2356,"Nopales (prickly pear), raw",Vegetable,2.2,1.9985223809523809,-0.2014776190476193
+2357,"Nopales (prickly pear), cooked",Vegetable,2.0,1.628269444444445,-0.371730555555555
+2358,"Cauliflower, green, raw",Vegetable,3.2,2.84108798821549,-0.3589120117845104
+2359,"Cauliflower, green, boiled",Vegetable,3.3,3.183772063492064,-0.11622793650793595
+2360,"Cauliflower, green, boiled, with salt",Vegetable,3.3,3.127394140211641,-0.17260585978835863
+2361,"Cabbage, raw",Vegetable,1.8,2.3185990079365064,0.5185990079365064
+2362,"Cabbage, boiled, drained",Vegetable,1.7,2.4209652380952362,0.7209652380952363
+2363,"Cucumber, raw",Vegetable,0.73,1.6050355555555569,0.8750355555555569
+2364,"Artichoke (Globe, French), raw",Vegetable,4.58,3.2933397301587304,-1.2866602698412697
+2365,"Artichoke (Globe, French), boiled, drained",Vegetable,3.88,3.826288468253969,-0.05371153174603105
+2366,"Asparagus, canned, drained solids",Vegetable,1.42,1.7337750793650795,0.31377507936507953
+2367,"Bamboo shoots, canned, drained solids",Vegetable,1.51,1.7120858201058196,0.20208582010581955
+2368,"Beans, lima, baby, frozen, unprepared",Vegetable,4.41,7.537372704517702,3.127372704517702
+2369,"Beans, lima, baby, frozen, boiled, drained",Vegetable,4.2,5.277159007936501,1.0771590079365012
+2370,"Beans, snap (Italian, green or yellow), raw",Vegetable,2.7,2.5697660582010555,-0.13023394179894465
+2371,"Beans, snap (Italian, green or yellow), boiled, drained",Vegetable,2.4,2.701978741943245,0.30197874194324514
+2372,"Beans, snap (Italian, green or yellow), canned, drained solids",Vegetable,2.1,1.9962400793650772,-0.1037599206349229
+2373,"Beets, canned, drained solids",Vegetable,2.07,1.5935670502645503,-0.4764329497354496
+2374,"Broccoli, raw",Vegetable,2.4,2.8233372486772477,0.42333724867724776
+2375,"Broccoli, boiled, drained",Vegetable,2.4,2.4089746031746015,0.008974603174601636
+2376,"Broccoli, frozen, chopped, unprepared",Vegetable,2.14,2.569607142857142,0.42960714285714197
+2377,"Broccoli, frozen, chopped, boiled, drained",Vegetable,2.33,2.8262632301587267,0.49626323015872664
+2378,"Brussels sprouts, raw",Vegetable,4.12,3.507625174603177,-0.6123748253968233
+2379,"Brussels sprouts, boiled, drained",Vegetable,3.57,2.744182523809525,-0.8258174761904749
+2380,"Carrot, raw",Vegetable,2.44,1.7948917698412696,-0.6451082301587303
+2381,"Carrot, boiled, drained",Vegetable,2.7,2.5969873015873004,-0.10301269841269978
+2382,"Carrot, canned, drained solids",Vegetable,1.55,1.4787426190476194,-0.07125738095238066
+2383,"Carrot, frozen, unprepared",Vegetable,2.25,2.2636128571428573,0.013612857142857315
+2384,"Carrot, frozen, boiled, drained",Vegetable,2.33,2.3206965079365083,-0.009303492063491792
+2385,"Cauliflower, raw",Vegetable,1.75,2.5716117566137573,0.8216117566137573
+2386,"Celery, raw",Vegetable,1.5,1.40598145021645,-0.09401854978354995
+2387,"Celery, boiled, drained",Vegetable,1.44,1.6839569444444464,0.2439569444444465
+2388,"Corn, sweet, yellow, raw",Vegetable,2.0,2.879037328042328,0.8790373280423278
+2389,"Corn, sweet, canned, cream style",Vegetable,1.34,1.9875231812169323,0.6475231812169322
+2390,"Corn, sweet, canned, vacuum pack, niblets",Vegetable,2.04,1.8746737182539657,-0.16532628174603436
+2391,"Corn, sweet, yellow, frozen, kernels cut off the cob, unprepared",Vegetable,1.9,3.3098357010581996,1.4098357010581997
+2392,"Corn, sweet, yellow, frozen, kernels cut off the cob, boiled, drained",Vegetable,1.92,2.162244378306878,0.24224437830687817
+2393,"Corn, sweet, frozen, kernels on the cob, unprepared",Vegetable,2.8,4.479547023809527,1.6795470238095271
+2394,"Garlic, raw",Vegetable,2.1,5.9442075132275125,3.8442075132275124
+2395,"Kale, raw",Vegetable,2.44,2.8353134920634915,0.39531349206349153
+2396,"Leeks (bulb and lower-leaf portion), raw",Vegetable,2.68,3.5214165873015904,0.8414165873015902
+2397,"Leeks (bulb and lower-leaf portion), boiled, drained",Vegetable,1.0,1.2734790873015864,0.27347908730158643
+2398,"Lettuce, iceberg",Vegetable,1.2,1.391623578643579,0.19162357864357915
+2399,"Mushroom, white, raw",Vegetable,1.0,2.3431696825396817,1.3431696825396817
+2400,"Mushroom, canned, drained solids",Vegetable,2.83,2.3656420000000016,-0.4643579999999985
+2401,"Onion, raw",Vegetable,1.7,2.453306015873015,0.7533060158730149
+2402,"Onion, boiled, drained",Vegetable,1.7,1.856335194805194,0.1563351948051941
+2403,"Onion rings, breaded, par-fried, frozen, unprepared",Vegetable,1.76,2.8779267532467556,1.1179267532467556
+2404,"Onion rings, breaded, par fried, frozen, heated in oven",Vegetable,2.26,3.8102991534391513,1.5502991534391515
+2405,"Parsley, fresh",Vegetable,3.3,4.205943856421358,0.9059438564213584
+2406,"Parsnip, raw",Vegetable,3.4,2.7807717027417014,-0.6192282972582985
+2407,"Parsnip, boiled, drained",Vegetable,3.24,3.2795699206349207,0.039569920634920486
+2408,"Peas, edible-podded (snow peas), raw",Vegetable,1.77,3.1249867777777744,1.3549867777777744
+2409,"Peas, green, raw",Vegetable,5.7,4.510763584656088,-1.1892364153439123
+2410,"Peas, green, boiled, drained",Vegetable,6.65,5.3639541005291,-1.2860458994709
+2411,"Peas, green, canned, drained solids",Vegetable,4.5,3.3381697698412696,-1.1618302301587304
+2412,"Peas, green, frozen, boiled, drained",Vegetable,4.4,4.410824444444446,0.01082444444444608
+2413,"Pepper, sweet, green, raw",Vegetable,1.41,1.7623572486772499,0.35235724867724993
+2414,"Pepper, sweet, green, boiled, drained",Vegetable,1.51,1.6582121428571406,0.14821214285714057
+2415,"Pepper, sweet, green, frozen, chopped, unprepared",Vegetable,1.41,1.784179603174603,0.37417960317460297
+2416,"Pepper, sweet, green, frozen, chopped, boiled, drained",Vegetable,0.9,1.153553571428572,0.25355357142857204
+2417,"Potato, flesh, raw",Vegetable,1.505,1.8241854285714283,0.3191854285714284
+2418,"Potato, skin, raw",Vegetable,3.3,2.923216023809527,-0.376783976190473
+2419,"Potato, flesh, baked",Vegetable,2.15,1.7492818730158752,-0.4007181269841247
+2420,"Potato, skin, baked",Vegetable,6.52,6.974939841269843,0.45493984126984355
+2421,"Potato, boiled with skin, flesh",Vegetable,1.53,1.9919383015873013,0.4619383015873013
+2422,"Potato, boiled without skin, flesh",Vegetable,1.4,1.988997208994708,0.5889972089947082
+2423,"Potato, flesh, cooked in skin, microwaved",Vegetable,2.21,1.9175623268398256,-0.2924376731601743
+2424,"Potato, skin, cooked in skin, microwaved",Vegetable,7.32,5.646782976190478,-1.6732170238095225
+2425,"Potato, canned, drained solids",Vegetable,0.9,3.141221587301589,2.241221587301589
+2426,"Potato, mashed, flakes without milk, dry",Vegetable,6.46,6.550501388888887,0.09050138888888704
+2427,"Potato, mashed, prepared from flakes without milk, whole milk and butter added",Vegetable,1.18,2.09506739021164,0.9150673902116402
+2428,"Potato, scalloped, dry mix, unprepared",Vegetable,5.38,8.862116439393931,3.4821164393939315
+2429,"Potato, scalloped, dry mix, prepared with water, whole milk and butter",Vegetable,1.23,1.4060365701058204,0.1760365701058204
+2430,"Potato, hashed brown, frozen, plain, unprepared",Vegetable,1.79,1.7090814867724868,-0.0809185132275132
+2431,"Potato, hashed brown, frozen, plain, prepared",Vegetable,2.21,2.9663679444444444,0.7563679444444444
+2432,"Potato puff, frozen, unprepared",Vegetable,2.58,3.470508476190474,0.8905084761904738
+2433,"Potato puff, frozen, prepared",Vegetable,3.06,3.292122010582009,0.232122010582009
+2434,"Potato, french-fried, frozen, unprepared",Vegetable,1.88,2.5762779100529105,0.6962779100529106
+2435,"Potato, french-fried, frozen, all types, salt added in processing, home-prepared, heated in oven",Vegetable,3.25,2.805037843915344,-0.44496215608465617
+2436,"Potato, french-fried, frozen, restaurant prepared, fried in vegetable oil",Vegetable,3.25,3.783179986772487,0.5331799867724869
+2437,"Potato, french-fried, frozen, cottage cut, salt not added in processing, unprepared",Vegetable,1.88,2.7461513492063507,0.8661513492063508
+2438,"Potato, french-fried, frozen, cottage cut, salt not added in processing, heated in oven",Vegetable,3.25,3.205634001924009,-0.044365998075991175
+2439,"Potato, french-fried, frozen, extruded, heated in oven",Vegetable,3.2,4.535649867724869,1.335649867724869
+2440,Potato flour,Vegetable,0.07,6.662642248677248,6.592642248677247
+2441,"Pumpkin, raw",Vegetable,1.11,1.878235264550264,0.7682352645502639
+2442,"Pumpkin, boiled, drained",Vegetable,1.11,1.5300809523809533,0.4200809523809532
+2443,"Radish, raw",Vegetable,1.6,1.5056915079365094,-0.09430849206349068
+2444,"Rutabaga (swede), raw",Vegetable,2.4,2.4791777186147175,0.07917771861471756
+2445,"Rutabaga (swede), boiled, drained",Vegetable,1.8,1.5209817592592594,-0.27901824074074066
+2447,"Spinach, canned, drained solids",Vegetable,2.28,2.235541904761904,-0.04445809523809574
+2448,"Squash, winter, acorn, raw",Vegetable,1.77,1.5364762169312176,-0.2335237830687824
+2449,"Squash, winter, acorn, baked",Vegetable,1.93,1.9635962830687823,0.03359628306878237
+2450,"Squash, winter, acorn, boiled, mashed",Vegetable,1.54,2.1624914550264567,0.6224914550264566
+2451,"Squash, winter, butternut, raw",Vegetable,1.23,1.9461516402116437,0.7161516402116437
+2452,"Squash, winter, butternut, baked",Vegetable,1.68,2.440923346560849,0.7609233465608491
+2453,"Squash, winter, butternut, frozen, unprepared",Vegetable,1.48,1.8224462698412711,0.34244626984127113
+2454,"Squash, winter, butternut, frozen, boiled",Vegetable,1.49,2.158639735449735,0.6686397354497349
+2455,"Squash, winter, hubbard, raw",Vegetable,2.14,2.7850686428571434,0.6450686428571433
+2456,"Squash, winter, hubbard, baked",Vegetable,2.3,4.456108312169314,2.156108312169314
+2457,"Squash, winter, hubbard, boiled, mashed",Vegetable,1.8,2.8463359629629625,1.0463359629629625
+2458,"Squash, winter, spaghetti, raw",Vegetable,1.06,2.323931904761905,1.2639319047619049
+2459,"Squash, winter, spaghetti, baked or boiled, drained",Vegetable,1.4,1.4856489682539689,0.08564896825396895
+2460,"Tomato, red, ripe, raw, year round average",Vegetable,1.21,1.297424285714285,0.08742428571428507
+2461,"Tomato, red, ripe, boiled",Vegetable,1.5,1.4191768915343923,-0.0808231084656077
+2462,"Tomato, red, ripe, canned, whole",Vegetable,0.78,1.1436299470899478,0.3636299470899478
+2463,"Tomato, red, ripe, canned, stewed",Vegetable,1.06,1.9829082804232792,0.9229082804232791
+2464,"Juice, tomato, canned",Vegetable,0.69,0.9306903306878305,0.24069033068783052
+2465,"Tomato products, canned, sauce",Vegetable,1.43,2.04225955026455,0.61225955026455
+2466,"Tomato products, canned, sauce with mushrooms",Vegetable,1.64,1.9390752116402121,0.2990752116402122
+2467,"Tomato products, canned, sauce with herbs and cheese",Vegetable,2.15,2.2647755317460327,0.11477553174603283
+2468,"Tomato products, canned, sauce with onions, green peppers and celery",Vegetable,1.74,2.6817464682539693,0.9417464682539693
+2469,"Tomato products, canned, sauce with tomato tidbits",Vegetable,1.7,2.5861183888888877,0.8861183888888877
+2470,"Turnip, raw",Vegetable,1.8,1.5914029100529106,-0.20859708994708948
+2471,"Turnip, frozen, unprepared",Vegetable,2.08,1.357306455026456,-0.7226935449735441
+2472,"Turnip, frozen, boiled, drained",Vegetable,2.13,2.2472309018759002,0.11723090187590035
+2473,"Vegetable juice cocktail, canned",Vegetable,0.56,1.0570487433862423,0.4970487433862423
+2474,"Vegetables, mixed, canned, drained solids",Vegetable,3.0,2.9090480952380955,-0.09095190476190451
+2475,"Beets, harvard, canned, solids and liquid",Vegetable,2.07,2.006400912698414,-0.06359908730158592
+2476,"Beets, pickled, canned, solids and liquid",Vegetable,1.85,2.0909505158730175,0.2409505158730174
+2477,"Pepper, jalapeno, canned, solids and liquid",Vegetable,2.01,2.4778656746031764,0.46786567460317663
+2478,"Potato, flesh and skin, baked",Vegetable,2.2,2.41118603174603,0.2111860317460299
+2479,"Potato, flesh and skin, cooked in skin, microwaved",Vegetable,2.5,3.3791851851851877,0.8791851851851877
+2480,"Broccoli, boiled, drained, with salt",Vegetable,2.4,2.4856847671957683,0.08568476719576834
+2481,"Celery, boiled, drained, with salt",Vegetable,1.44,1.4776804629629623,0.03768046296296235
+2482,"Corn, sweet, yellow, frozen, kernels cut off the cob, boiled, drained, with salt",Vegetable,1.92,2.383536497354498,0.463536497354498
+2483,"Onion, boiled, drained, with salt",Vegetable,1.7,1.8462781349206336,0.14627813492063368
+2484,"Pepper, sweet, red, raw",Vegetable,1.41,1.8276732539682525,0.4176732539682526
+2485,"Pepper, sweet, green, boiled, drained, with salt",Vegetable,2.51,1.45429177248677,-1.0557082275132297
+2486,"Pepper, sweet, red, boiled, drained",Vegetable,1.51,1.5909360846560854,0.08093608465608537
+2487,"Pepper, sweet, red, boiled, drained, with salt",Vegetable,1.51,1.9242575925925913,0.4142575925925913
+2490,"Tomato, red, ripe, boiled, with salt",Vegetable,1.5,1.8205291666666676,0.32052916666666764
+2491,"Corn, sweet, white, frozen, kernels off cob, unprepared",Vegetable,1.9,3.2863944312169298,1.3863944312169298
+2492,"Corn, sweet, white, frozen, kernels off cob, boiled, drained",Vegetable,1.92,2.9587474847374806,1.0387474847374807
+2493,"Corn, sweet, white, frozen, kernels off cob, boiled, drained, with salt",Vegetable,2.8,2.4329174788359773,-0.3670825211640225
+2494,Tomato ketchup (catsup),Vegetable,1.7,2.5053955651755646,0.8053955651755647
+2495,"Pickles, cucumber, dill (includes Kosher and Polish)",Vegetable,1.11,1.0318903703703703,-0.07810962962962975
+2496,"Pimento, canned",Vegetable,1.3,2.2838534126984125,0.9838534126984124
+2497,"Pickles, cucumber, dill, low sodium",Vegetable,1.11,1.0721001984126974,-0.03789980158730266
+2498,"Tomato ketchup (catsup), low sodium",Vegetable,1.7,2.616450396825398,0.9164503968253979
+2499,"Seaweed, dulse (laver, nori), dried",Vegetable,1.8701,18.02215087301588,16.15205087301588
+2500,"Beets, raw",Vegetable,1.91,1.998116227513225,0.08811622751322501
+2501,"Beets, boiled, drained",Vegetable,2.02,2.0748339417989405,0.05483394179894052
+2502,"Fiddlehead greens (ferns), frozen, unprepared",Vegetable,1.86,2.1677129894179865,0.3077129894179864
+2505,"Potato, flesh and skin, raw",Vegetable,1.61,1.6320259801587302,0.02202598015873014
+2506,"Potato, boiled, flesh and skin",Vegetable,1.64,1.9169937566137552,0.27699375661375525
+2580,"Soybean kernels, roasted, unsalted",Legume,17.7,14.617399074074068,-3.082600925925931
+3243,"Beans, adzuki, mature seeds, dry",Legume,12.7,19.666872142857134,6.9668721428571345
+3244,"Beans, adzuki, mature seeds, boiled",Legume,7.3,7.234771851851847,-0.0652281481481527
+3247,"Beans, baked, homemade",Legume,5.5,5.310368875661379,-0.18963112433862062
+3248,"Beans, baked, canned, plain or vegetarian",Legume,4.1,5.441960317460317,1.341960317460317
+3250,"Beans, baked, canned, with wieners",Legume,6.9,4.28354002645503,-2.6164599735449707
+3251,"Beans, baked, canned, with pork and sweet sauce",Legume,4.4,4.130378809523811,-0.2696211904761894
+3252,"Beans, black turtle, mature seeds, dry",Legume,15.5,16.471727093554577,0.971727093554577
+3253,"Beans, black turtle, mature seeds, boiled",Legume,8.3,7.806775978835975,-0.49322402116402575
+3254,"Beans, black turtle, mature seeds, canned, solids and liquid",Legume,6.9,5.559090006613755,-1.3409099933862452
+3255,"Beans, cranberry (roman), mature seeds, dry",Legume,24.7,15.5922307142857,-9.1077692857143
+3256,"Beans, cranberry (roman), mature seeds, boiled",Legume,8.6,7.617928981481479,-0.9820710185185204
+3257,"Beans, french, mature seeds, dry",Legume,25.2,17.070267023809524,-8.129732976190475
+3258,"Beans, french, mature seeds, boiled",Legume,9.4,7.800452444444448,-1.599547555555552
+3259,"Beans, great northern, mature seeds, dry",Legume,20.2,16.56809154761904,-3.6319084523809586
+3260,"Beans, great northern, mature seeds, boiled",Legume,7.0,5.132427023809523,-1.867572976190477
+3261,"Beans, great northern, canned, solids and liquid",Legume,4.9,5.751813333333332,0.8518133333333315
+3264,"Beans, kidney, light red, mature seeds, boiled",Legume,9.3,7.350425158730158,-1.9495748412698424
+3265,"Beans, kidney, dark red, canned, solids and liquid",Legume,4.3,4.405181481481482,0.10518148148148221
+3266,"Beans, navy, canned, solids and liquid",Legume,5.1,5.823698994709001,0.7236989947090011
+3267,"Beans, pink, mature seeds, dry",Legume,12.7,19.003143055555544,6.3031430555555445
+3268,"Beans, pink, mature seeds, boiled",Legume,5.3,5.310267711640213,0.010267711640213228
+3269,"Beans, pinto, mature seeds, dry",Legume,15.5,15.550014523809523,0.05001452380952287
+3270,"Beans, pinto, mature seeds, boiled",Legume,9.0,9.492108703703712,0.4921087037037122
+3271,"Beans, pinto, canned, solids and liquid",Legume,4.6,4.3286032010582005,-0.27139679894179913
+3272,"Beans, small white, mature seeds, dry",Legume,24.9,16.729489907407412,-8.170510092592586
+3273,"Beans, small white, mature seeds, boiled",Legume,10.4,9.401712460317466,-0.9982875396825346
+3274,"Beans, yellow, mature seeds, dry",Legume,25.1,19.27751453703702,-5.82248546296298
+3275,"Beans, yellow, mature seeds, boiled",Legume,10.4,9.384938412698421,-1.0150615873015791
+3276,"Beans, white, canned, solids and liquid",Legume,4.8,5.311750079365081,0.5117500793650809
+3277,"Broadbeans (fava beans), canned, solids and liquid",Legume,3.7,4.956539801587299,1.2565398015872988
+3278,"Carob (St. John's bread), flour",Legume,39.8,27.8197979462963,-11.980202053703696
+3279,"Chickpeas (garbanzo beans, bengal gram), canned, solids and liquid",Legume,4.4,3.7065445079365062,-0.6934554920634941
+3280,"Black-eyed peas (cowpeas), catjang, mature seeds, dry",Legume,10.7,19.87329212842711,9.17329212842711
+3281,"Black-eyed peas (cowpeas), catjang, mature seeds, boiled",Legume,3.6,4.748975793650793,1.1489757936507927
+3282,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, dry",Legume,10.6,22.223888637566102,11.623888637566102
+3283,"Black-eyed peas (cowpeas, crowder, southern)), common, mature seeds, boiled",Legume,6.5,5.558018346560847,-0.9419816534391527
+3284,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, canned, plain, solids and liquid",Legume,3.3,4.253994365079365,0.9539943650793647
+3285,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, canned with pork",Legume,3.3,2.126422751322752,-1.173577248677248
+3286,"Beans, hyacinth, mature seeds, dry",Legume,25.6,14.916571362433878,-10.683428637566124
+3288,"Beans, lima, dry, large, mature seeds, dry",Legume,19.0,15.877827040644528,-3.1221729593554723
+3289,"Beans, lima, dry, large, mature seeds, boiled",Legume,7.0,6.26232584656085,-0.7376741534391504
+3290,"Beans, lima, dry, large, canned, solids and liquid",Legume,4.8,4.485732021164023,-0.3142679788359768
+3291,"Beans, lima, dry, baby, mature seeds, dry",Legume,20.6,16.51136965608466,-4.088630343915341
+3292,"Beans, lima, dry, baby, mature seeds, boiled",Legume,7.7,7.161673465608468,-0.5383265343915324
+3293,"Lupins, mature seeds, dry",Legume,18.9,18.34634190476189,-0.5536580952381094
+3294,"Lupins, mature seeds, boiled",Legume,2.8,2.765383253968255,-0.03461674603174503
+3297,"Beans, legumes, mung (green gram), mature seeds, dry",Legume,16.3,15.376127063492076,-0.9238729365079248
+3298,"Beans, legumes, mung (green gram), mature seeds, boiled",Legume,7.6,6.760234239417986,-0.8397657605820132
+3299,"Pasta, mung beans noodles (chinese, cellophane or long rice noodles), dehydrated",Legume,0.5,6.945165052910054,6.445165052910054
+3300,"Beans, mungo, mature seeds, dry",Legume,18.3,17.437109066137563,-0.8628909338624382
+3301,"Beans, mungo, mature seeds, boiled",Legume,6.4,6.26496322751323,-0.13503677248677004
+3302,"Peanuts, all types, dry-roasted, salt added",Legume,8.4,8.267512380952383,-0.13248761904761786
+3303,"Peanuts, Spanish, raw",Legume,9.5,8.721696497354504,-0.7783035026454961
+3304,"Peanuts, Spanish, oil-roasted, salt added",Legume,8.9,8.82734497354499,-0.07265502645500987
+3305,"Peanuts, Valencia, raw",Legume,8.7,8.508925132275149,-0.1910748677248506
+3306,"Peanuts, Valencia, oil-roasted, salt added",Legume,8.9,8.59189841269843,-0.3081015873015698
+3307,"Peanuts, Virginia, raw",Legume,8.5,8.609829064285718,0.10982906428571759
+3308,"Peanuts, Virginia, oil-roasted, salt added",Legume,8.9,8.872546428571445,-0.027453571428555534
+3309,"Peanut butter, chunk type, fat, sugar and salt added",Legume,8.0,6.7654216455026415,-1.2345783544973585
+3310,"Peanut flour, defatted, salt added",Legume,15.8,14.527413725661368,-1.2725862743386323
+3311,"Peanut flour, low fat",Legume,15.8,12.040393481481471,-3.7596065185185292
+3312,"Peas, pigeon (red gram), mature seeds, dry",Legume,15.0,16.383487870370367,1.3834878703703666
+3313,"Peas, pigeon (red gram), mature seeds, boiled",Legume,6.7,4.803130978835981,-1.8968690211640196
+3314,"Refried beans, canned",Legume,3.7,3.598613523809526,-0.10138647619047436
+3315,"Meatless, bacon",Legume,2.6,2.9277364021164,0.3277364021164
+3316,"Meatless, sausage",Legume,2.8,4.231881432539684,1.4318814325396838
+3317,"Soybean kernels, roasted, salt added",Legume,17.7,13.352376507936507,-4.347623492063493
+3318,"Soybeans, dry, roasted",Legume,8.1,12.970392489153436,4.870392489153437
+3319,"Soybean, fermented products, miso",Legume,5.4,5.81378896825397,0.4137889682539697
+3320,"Soybean, fermented products, natto",Legume,5.4,4.6743961640211635,-0.7256038359788368
+3322,"Soy flour, full-fat",Legume,9.6,12.148126430687823,2.548126430687823
+3323,"Soy flour, full-fat, roasted",Legume,9.7,14.582796587301573,4.8827965873015735
+3324,"Soy flour, defatted",Legume,17.5,16.359081582804222,-1.1409184171957776
+3325,"Soy flour, low fat",Legume,16.0,11.494807734126978,-4.505192265873022
+3327,Soy protein concentrate (prepared with alcohol),Legume,5.5,5.120073831084657,-0.37992616891534325
+3328,Soy protein isolate (prepared with sodium),Legume,0.0,4.331609863227508,4.331609863227508
+3331,"Tofu, koyadofu, dried-frozen",Legume,7.2,4.592327788888889,-2.607672211111111
+3334,"Beans, yardlong, mature seeds, dry",Legume,11.0,15.91854056878308,4.918540568783079
+3335,"Beans, yardlong, mature seeds, boiled",Legume,3.8,4.743383201058203,0.9433832010582028
+3336,"Beans, winged (goa beans), mature seeds, dry",Legume,25.9,12.771409968253959,-13.12859003174604
+3338,"Hummus, homemade",Legume,4.0,5.487691792328041,1.4876917923280413
+3339,"Falafel, homemade",Legume,7.8,4.729634224603179,-3.070365775396821
+3340,"Beans, adzuki, mature seeds, boiled, salt added",Legume,7.3,7.364337817460314,0.06433781746031375
+3341,"Beans, black, mature seeds, boiled, salt added",Legume,8.7,6.871670202020199,-1.8283297979798006
+3342,"Beans, black turtle, mature seeds, boiled, salt added",Legume,8.3,7.8807820767195755,-0.4192179232804252
+3343,"Beans, cranberry (roman), mature seeds, boiled, salt added",Legume,8.6,8.167398571428581,-0.43260142857141837
+3344,"Beans, french, mature seeds, boiled, salt added",Legume,9.4,8.164448571428569,-1.2355514285714317
+3345,"Beans, great northern, mature seeds, boiled, salt added",Legume,7.0,5.120282089947091,-1.879717910052909
+3347,"Beans, kidney, light red, mature seeds, boiled, salt added",Legume,9.3,7.583821230158727,-1.7161787698412736
+3348,"Beans, pink, mature seeds, boiled, salt added",Legume,5.3,5.834510158730157,0.5345101587301571
+3349,"Beans, pinto, mature seeds, boiled, salt added",Legume,9.0,9.421924947089952,0.421924947089952
+3350,"Beans, small white, mature seeds, boiled, salt added",Legume,10.4,9.289120476190483,-1.1108795238095173
+3351,"Beans, yellow, mature seeds, boiled, salt added",Legume,10.4,9.733029841269847,-0.6669701587301535
+3352,"Broadbeans (fava beans), mature seeds, boiled, with salt",Legume,5.4,5.7893759126984135,0.3893759126984131
+3353,"Black-eyed peas (cowpeas), catjang, mature seeds, boiled, salt added",Legume,3.6,4.290038002645507,0.6900380026455069
+3354,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, boiled, salt added",Legume,6.5,5.558018346560847,-0.9419816534391527
+3356,"Beans, lima, dry, large, mature seeds, boiled, salt added",Legume,7.0,6.354582261904764,-0.6454177380952357
+3357,"Beans, lima, dry, baby, mature seeds, boiled, salt added",Legume,7.7,7.204640466570464,-0.49535953342953576
+3358,"Lupins, mature seeds, boiled, salt added",Legume,2.8,3.3862856613756596,0.5862856613756597
+3360,"Beans, legumes, mung (green gram), mature seeds, boiled, salt added",Legume,7.6,6.864937566137563,-0.7350624338624367
+3361,"Beans, mungo, mature seeds, boiled, salt added",Legume,6.4,6.672033187830686,0.27203318783068564
+3362,"Peanuts, all types, dry roasted",Legume,8.4,8.232159629629628,-0.16784037037037258
+3363,"Peanuts, Spanish, oil-roasted",Legume,8.9,8.803691798941818,-0.09630820105818216
+3364,"Peanuts, Valencia, oil-roasted",Legume,8.9,8.544360052910077,-0.35563994708992297
+3365,"Peanuts, Virginia, oil-roasted",Legume,8.9,8.815775925925937,-0.08422407407406318
+3366,"Peanut butter, chunk type, fat and sugar added",Legume,8.0,6.7654216455026415,-1.2345783544973585
+3367,"Peas, pigeon (red gram), mature seeds, boiled, salt added",Legume,6.7,4.803130978835981,-1.8968690211640196
+3368,Soy protein concentrate (prepared with acid and water wash),Legume,5.5,5.1247092743386204,-0.37529072566137955
+3369,Soy protein isolate (prepared with potassium),Legume,0.0,6.189745909523814,6.189745909523814
+3370,"Tofu, koyadofu, dried-frozen (prepared with calcium sulphate)",Legume,1.2,8.055644084920639,6.855644084920638
+3372,"Beans, yardlong, mature seeds, boiled, salt added",Legume,3.8,5.2074130158730165,1.4074130158730167
+3374,"Beans, baked, canned, with pork",Legume,5.535,4.861574365079374,-0.6734256349206262
+3375,"Beans, baked, canned, with pork and tomato sauce",Legume,5.5,4.3316958531746055,-1.1683041468253945
+3376,"Beans, black, mature seeds, dry",Legume,13.79,16.88134765873016,3.091347658730161
+3377,"Beans, black, mature seeds, boiled",Legume,6.97,7.717306428571439,0.7473064285714388
+3378,"Beans, cranberry, canned, with solids and liquid",Legume,6.3,5.379689126984128,-0.9203108730158718
+3379,"Beans, kidney, all types, canned, solids and liquid",Legume,4.3,4.581264999999998,0.28126499999999854
+3380,"Beans, kidney, light red, mature seeds, dry",Legume,24.9,17.475279603174602,-7.424720396825396
+3381,"Beans, kidney, dark red, mature seeds, dry",Legume,14.67,19.26614481481481,4.596144814814808
+3382,"Beans, kidney, dark red, mature seeds, boiled",Legume,6.59,7.033067063492056,0.44306706349205616
+3383,"Beans, navy, mature seeds, dry",Legume,16.5,17.876706075036072,1.376706075036072
+3384,"Beans, navy, mature seeds, boiled",Legume,6.8,9.273455806878312,2.473455806878312
+3385,"Beans, white, mature seeds, dry",Legume,14.85,22.18387591269838,7.33387591269838
+3386,"Beans, white, mature seeds, boiled",Legume,6.89,7.454608928571427,0.5646089285714275
+3387,"Broadbeans (fava beans), mature seeds, dry",Legume,14.87,17.154880223665227,2.284880223665228
+3388,"Broadbeans (fava beans), mature seeds, boiled",Legume,6.23,5.393798703703706,-0.8362012962962941
+3389,"Chickpeas (garbanzo beans, bengal gram), mature seeds, dry",Legume,10.03,18.144114576719574,8.114114576719574
+3390,"Chickpeas (garbanzo beans, bengal gram), mature seeds, boiled",Legume,4.56,5.87147464259259,1.3114746425925903
+3391,"Chili with beans, canned",Legume,3.64,3.597466412698415,-0.042533587301585296
+3392,"Lentils, mature seeds, dry",Legume,10.66,14.15474194444445,3.494741944444449
+3393,"Lentils, mature seeds, boiled",Legume,4.25,4.466773571428573,0.2167735714285728
+3394,"Peas, split, mature seeds, dry",Legume,6.92,18.494658677248665,11.574658677248665
+3395,"Peas, split, mature seeds, boiled",Legume,2.92,5.04943658730159,2.1294365873015897
+3396,"Peanuts, all types, raw",Legume,7.8,8.79114094179895,0.9911409417989505
+3397,"Peanuts, all types, boiled, salt added",Legume,5.3,4.980870903439153,-0.31912909656084665
+3398,"Peanuts, all types, oil-roasted, salt added",Legume,7.4,7.482110317460314,0.08211031746031328
+3399,"Peanut butter, smooth type, fat, sugar and salt added",Legume,5.6,6.689328269841266,1.0893282698412667
+3400,"Soybeans, mature seeds, dry",Legume,15.06,14.922764388888888,-0.13723561111111238
+3401,"Soybeans, mature seeds, dry, boiled",Legume,6.3,4.958809523809527,-1.341190476190473
+3404,"Tofu, regular, firm or extra firm (prepared with magnesium chloride and calcium sulphate or calcium chloride)",Legume,0.9,0.6521269179894185,-0.24787308201058156
+3407,"Beans, kidney, dark red, mature seeds, boiled, salt added",Legume,6.59,6.569074024771521,-0.0209259752284785
+3408,"Beans, navy, mature seeds, boiled, salt added",Legume,10.5,7.438698214285707,-3.061301785714293
+3409,"Beans, white, mature seeds, boiled, salt added",Legume,6.89,7.3818186375661385,0.49181863756613886
+3410,"Chickpeas (garbanzo beans, bengal gram), mature seeds, boiled, salt added",Legume,4.56,5.349007619047618,0.7890076190476183
+3411,"Lentils, mature seeds, boiled, salt added",Legume,4.25,4.471075251322751,0.22107525132275097
+3412,"Peas, split, mature seeds, boiled, salt added",Legume,2.92,4.3779192989418,1.4579192989417997
+3413,"Peanuts, all types, oil-roasted",Legume,7.4,7.250900960317461,-0.14909903968253957
+3414,"Peanut butter, smooth type, fat and sugar added",Legume,5.6,6.7489287301587275,1.1489287301587279
+3415,"Soybeans, dry, mature seeds, boiled, salt added",Legume,6.3,4.989521428571431,-1.3104785714285692
+3418,"Tofu, regular, medium firm or firm (prepared with calcium sulphate)",Legume,0.3,0.6367773280423282,0.33677732804232824
+4736,"Tomato, red, ripe, canned, crushed",Vegetable,1.9,2.8651603816738818,0.9651603816738819
+4845,"Mangosteen, canned, syrup pack",Fruit,1.8,4.263652910052912,2.463652910052912
+4846,"Jackfruit, canned, syrup pack",Fruit,0.9,1.7076205555555548,0.8076205555555548
+4847,"Durian, raw or frozen",Fruit,3.8,3.4322316402116417,-0.3677683597883581
+4848,"Cucumber, peeled, raw",Vegetable,0.7,1.458082936507937,0.7580829365079371
+4849,"Tomato, yellow, raw",Vegetable,0.7,1.1519069444444439,0.4519069444444439
+4850,"Arrowroot, raw",Vegetable,1.3,3.689494558201057,2.389494558201057
+4851,"Broccoli, chinese, cooked",Vegetable,2.5,1.7792272727272715,-0.7207727272727285
+4854,"Broadbeans (fava beans), in pod, raw",Vegetable,7.5,6.0226413624338635,-1.4773586375661365
+4855,"Grape leaves (vine leaves), raw",Vegetable,11.0,4.95405201058201,-6.04594798941799
+4856,"Grape leaves (vine leaves), canned",Vegetable,9.9,2.728613108465609,-7.171386891534391
+4857,"Pepper, banana, raw",Vegetable,3.4,2.560079698412699,-0.8399203015873011
+4858,"Pepper, serrano, raw",Vegetable,3.7,2.76269857142857,-0.9373014285714301
+4859,"Pepper, ancho, dried",Vegetable,21.6,9.026483980158732,-12.57351601984127
+4860,"Pepper, jalapeno, raw",Vegetable,2.8,1.6677201984126986,-1.1322798015873012
+4861,"Pepper, chili, green, canned",Vegetable,1.7,1.4813793650793632,-0.21862063492063677
+4862,"Pepper, Hungarian, raw",Vegetable,1.0,1.655292182539683,0.6552921825396829
+4863,"Pepper, pasilla, dried",Vegetable,26.8,20.237772777777767,-6.5622272222222335
+4864,"Epazote, raw",Vegetable,3.8,1.625413452380953,-2.1745865476190467
+4865,"Fireweed, Indigenous, leaves, raw",Vegetable,10.6,4.977239126984127,-5.6227608730158725
+4866,"Mushroom, oyster, raw",Vegetable,2.3,2.8370746560846554,0.5370746560846555
+4867,"Mushroom, straw, canned, drained solids",Vegetable,2.5,2.911378756613759,0.4113787566137588
+4868,"Wasabi, root, (Japanese horseradish), raw",Vegetable,7.8,4.222883015873017,-3.5771169841269828
+4869,"Lentils, pink, mature seeds, dry",Legume,10.8,14.307131071428579,3.507131071428578
+4870,"Hummus, commercial",Legume,5.5,5.358311251851854,-0.14168874814814636
+4878,"Rambutan, canned, syrup pack",Fruit,0.9,2.272034907407408,1.372034907407408
+4879,Prune puree,Fruit,3.3,8.756592484126983,5.4565924841269835
+4880,"Tomato, orange, raw",Vegetable,0.9,1.527702063492064,0.6277020634920639
+4881,"Chrysanthemum leaves, raw",Vegetable,3.0,2.6240173015873007,-0.37598269841269927
+4883,"Malabar spinach, cooked",Vegetable,2.1,1.5495076984126972,-0.5504923015873029
+4884,"Mushroom, fungi, Cloud ears, dried",Vegetable,70.1,12.416159071669066,-57.68384092833093
+4885,"Yautia (tannier), raw",Vegetable,1.5,3.7045381878306904,2.2045381878306904
+4886,Chickpea flour (besan),Legume,10.8,19.208005740740727,8.408005740740727
+4909,"Tofu, regular, soft or firm, prepared with magnesium chloride (nigari)",Legume,1.0,0.41903219576719625,-0.5809678042328037
+4910,"Tofu, silken, soft, shelf stable",Legume,0.1,1.3039301190476194,1.2039301190476193
+4911,"Tofu, silken, firm, shelf stable",Legume,0.1,0.2540414550264552,0.1540414550264552
+4912,"Tofu, silken, extra firm, shelf stable",Legume,0.1,0.26868600529100517,0.16868600529100516
+4913,"Tofu, silken, light, firm",Legume,0.0,0.33539542328042315,0.33539542328042315
+4914,"Tofu, silken, light, extra firm",Legume,0.0,0.35587650793650805,0.35587650793650805
+4973,"Mushroom, portabella (portobello), raw",Vegetable,1.3,1.977692314093315,0.6776923140933149
+4974,"Mushroom, brown, Italian (crimini), raw",Vegetable,0.6,2.4990665873015865,1.8990665873015864
+5277,"Potato, mashed, homemade, prepared with 2% M.F. milk and margarine",Vegetable,1.129,1.3785789193121691,0.24957891931216913
+5278,"Potato, mashed, homemade, prepared with 2% M.F. milk",Vegetable,1.224,1.8222899841269842,0.5982899841269842
+5279,"Potato, mashed, homemade, prepared with 2% M.F. milk and butter",Vegetable,1.13,1.6706405502645503,0.5406405502645504
+5282,"Abiyuch, raw",Fruit,5.3,2.124455920634921,-3.175544079365079
+5283,"Rowal, raw",Fruit,6.2,3.2929816296296313,-2.907018370370369
+5284,"Potato, Russet, flesh and skin, raw",Vegetable,1.3,1.7806650939153448,0.48066509391534473
+5285,"Potato, white, flesh and skin, raw",Vegetable,2.4,2.4689974999999995,0.0689974999999996
+5286,"Potato, red, flesh and skin, raw",Vegetable,1.7,3.007451591269843,1.307451591269843
+5389,"Blackberry juice, canned",Fruit,0.1,2.0247501587301597,1.9247501587301596
+5390,"Cranberry, dried, sweetened",Fruit,5.3,5.267675230158727,-0.03232476984127253
+5391,"Olive, pickled, canned or bottled, green",Fruit,3.3,1.9246163597883594,-1.3753836402116404
+5393,"Fruit cocktail (peach, pear, apricot, pineapple, cherry, grape), canned, heavy syrup, drained",Fruit,1.7,1.39771201058201,-0.30228798941798996
+5394,"Pineapple, canned, juice pack, drained",Fruit,1.3,1.269415126984128,-0.030584873015871983
+5395,"Apricot, canned, heavy syrup pack, drained",Fruit,2.7,1.4485647883597876,-1.2514352116402125
+5396,"Cherry, sweet, canned, heavy syrup, drained",Fruit,2.3,1.8216672751322749,-0.47833272486772493
+5397,"Peach, canned, heavy syrup, drained",Fruit,1.2,1.7745792857142837,0.5745792857142837
+5398,"Pear, canned, heavy syrup, drained",Fruit,2.7,2.12080119047619,-0.5791988095238101
+5399,"Plum, canned, heavy syrup, drained",Fruit,1.5,1.6489249867724864,0.14892498677248645
+5400,"Tangerine, (mandarin), canned, juice pack, drained",Fruit,1.2,1.333041598124099,0.1330415981240991
+5401,"Date, medjool",Fruit,6.7,9.562204100529101,2.862204100529101
+5403,"Pineapple, raw, traditional varieties",Fruit,1.4,1.205824047619046,-0.19417595238095386
+5404,"Pineapple, raw, extra sweet variety",Fruit,1.4,1.3533613386243393,-0.04663866137566064
+5410,"Broccoli raab (rapini), raw",Vegetable,2.7,1.5718675793650783,-1.128132420634922
+5411,"Broccoli raab (rapini), cooked",Vegetable,2.8,2.450344021164019,-0.349655978835981
+5412,"Lettuce, red leaf",Vegetable,0.9,1.123316111111113,0.22331611111111294
+5413,"Onion, young green, tops only",Vegetable,1.8,1.895009264069264,0.09500926406926391
+5414,"Onion, sweet, raw",Vegetable,0.9,1.6785560582010577,0.7785560582010577
+5415,"Pepper, sweet, green, sauteed",Vegetable,1.8,2.4583282389369887,0.6583282389369887
+5416,"Carrot, dehydrated",Vegetable,23.6,8.789360968253975,-14.810639031746026
+5417,"Pepper, sweet, red, sauteed",Vegetable,1.8,2.8923681637806653,1.0923681637806653
+5419,"Pickles, chowchow, with cauliflower onion mustard, sweet",Vegetable,1.5,3.7321566666666666,2.2321566666666666
+5428,"Peanut butter, smooth, reduced fat",Legume,5.2,15.207774920634916,10.007774920634915
+5472,"Juice, Orange-strawberry-banana",Fruit,0.2,1.117558436748436,0.917558436748436
+5492,"Indian, papad (papadum)",Legume,18.6,12.609845436507937,-5.990154563492064
+5509,"Peanut butter, reduced sodium",Legume,6.6,7.751204051587303,1.1512040515873032
+5534,"Beans, chili, barbecue, ranch style, cooked",Legume,4.2,3.961980095238095,-0.23801990476190538
+5535,"Pasta, vermicelli, made from soy, dry",Legume,3.9,10.208310568783071,6.308310568783071
+5536,"Beans, liquid from stewed kidney beans",Legume,0.1,2.1465526984126986,2.0465526984126985
+5537,"Meatless, chicken",Legume,3.6,2.629517619047622,-0.9704823809523782
+5539,"Wiener (frankfurter), meatless",Legume,3.9,3.6837934126984146,-0.21620658730158526
+5540,"Meatless, luncheon slices",Legume,1.1,3.5019604761904772,2.401960476190477
+5541,"Meatless, meatballs",Legume,4.6,3.90541246031746,-0.6945875396825398
+5543,"Meatless, fillets",Legume,6.1,4.164467146825398,-1.9355328531746014
+5544,"Meatless, sandwich spread",Legume,3.3,3.2518619841269842,-0.04813801587301558
+5546,"Meatless, meat loaf or patty",Legume,4.6,3.90541246031746,-0.6945875396825398
+5547,"Radish, hawaiian style, pickled",Vegetable,2.2,2.420254788359791,0.22025478835979095
+5548,"Cabbage, japanese style, fresh, pickled",Vegetable,3.1,2.798869076719577,-0.3011309232804229
+5549,"Cabbage, mustard, with salt",Vegetable,3.1,1.8068065291005295,-1.2931934708994706
+5550,"Eggplant, pickled",Vegetable,2.5,3.1310512698412665,0.6310512698412665
+5554,"Meatless, bacon bits",Legume,10.2,10.630507513227522,0.4305075132275231
+5557,"Tomato sauce, unsalted",Vegetable,1.5,1.9405098015873026,0.4405098015873026
+5572,"Soybean, curd cheese",Legume,0.0,3.2213241534391517,3.2213241534391517
+5573,"Potato, canned, drained solids, unsalted",Vegetable,2.4,2.751390833333334,0.3513908333333342
+5574,"Vegetables, mixed, canned, unsalted",Vegetable,3.1,2.748353460798462,-0.3516465392015382
+5586,"Juice, tomato and vegetable, low sodium",Vegetable,0.8,1.501199854497356,0.7011998544973559
+5593,"Cranberry juice, unsweetened",Fruit,0.1,1.2492028042328038,1.1492028042328037
+5595,"Turnip greens, canned, unsalted",Vegetable,1.3,1.3115612566137567,0.01156125661375662
+5599,"Hearts of palm, raw",Vegetable,1.5,4.602248280423283,3.102248280423283
+5605,Yeast extract spread,Vegetable,6.5,6.254087645502644,-0.2459123544973556
+5606,"Meatless, chicken, breaded, fried",Legume,4.3,4.79441563492064,0.49441563492064056
+5609,"Beans, baked, canned, unsalted",Legume,5.5,5.264547354497355,-0.23545264550264466
+5610,"Yogourt (yogurt), tofu",Legume,0.2,3.4261439312169313,3.226143931216931
+5624,"Celery flakes, dried",Vegetable,27.8,17.92876687830688,-9.87123312169312
+5706,"Potato, Russet, flesh and skin, baked",Vegetable,2.3,3.1148187142857138,0.814818714285714
+5707,"Potato, white, flesh and skin, baked",Vegetable,2.1,2.282501825396825,0.1825018253968249
+5708,"Potato, red, flesh and skin, baked",Vegetable,1.8,2.002574728835977,0.20257472883597694
+5883,"Fireweed, Indigenous, young leaves, raw",Vegetable,6.0,2.9400211904761884,-3.0599788095238116
+5918,"Lentils, pink, mature seeds, boiled",Legume,3.305,6.318350238095247,3.013350238095247
+5920,"Pasta, vermicelli, made from soy, cooked",Legume,2.111,0.9534786772486769,-1.1575213227513235
+5956,"Clementine, raw",Fruit,1.7,1.986927738095238,0.28692773809523797
+5957,"Mushroom, portabella (portobello), grilled",Vegetable,2.2,2.789868452380953,0.5898684523809528
+5958,"Mushroom, white, stir-fried, no fat added",Vegetable,1.8,2.2651379629629624,0.4651379629629624
+5959,"Mushroom, shiitake, stir-fried, no fat added",Vegetable,3.6,3.373816666666666,-0.22618333333333407
+5960,"Onion, yellow, sauteed",Vegetable,1.7,2.608990436507937,0.9089904365079369
+5968,"Meatless, soy burger patty, unprepared",Legume,4.9,5.245167791005288,0.34516779100528794
+6181,"Beans, black, flour",Legume,14.68,12.538564064454066,-2.1414359355459336
+6182,"Beans, white, flour",Legume,15.86,13.288764603174613,-2.5712353968253865
+6183,"Lentils, flour",Legume,11.57,14.737664788359796,3.1676647883597955
+6184,"Cassava (manioc), flour",Vegetable,3.93,9.924399365079353,5.994399365079353
+6188,"Yam, flour",Vegetable,13.23,8.868525555555548,-4.361474444444452
+6197,"Sauce, pizza, canned, ready-to-serve",Vegetable,2.0,3.0793806772486794,1.0793806772486794
+6203,"Orange juice, chilled, includes from concentrate, fortified with added calcium and vitamin D",Fruit,0.2,1.7597054100529106,1.5597054100529106
+6204,"Guava, nectar, canned",Fruit,1.0,1.1775059285714289,0.17750592857142888
+6205,"Mango, nectar, canned",Fruit,0.3,0.5094758730158729,0.20947587301587295
+6217,"Soybeans, green (edamame), frozen, unprepared",Vegetable,4.8,2.7025675595238114,-2.0974324404761884
+6218,"Soybeans, green (edamame), frozen, prepared",Vegetable,5.2,2.7982831719576713,-2.401716828042329
+6219,"Mushroom, Maitake, raw",Vegetable,2.7,2.5603952068302065,-0.13960479316979368
+6220,"Peanut butter, reduced sugar",Legume,7.8,7.750594444444444,-0.04940555555555548
+6259,"Salmonberry, raw",Fruit,1.9,1.9870537460317461,0.0870537460317462
+6260,"Chokecherry, raw, pitted",Fruit,17.0,2.9055819841269828,-14.094418015873018
+6263,"Corn, dried, yellow",Vegetable,20.5,11.33350707671957,-9.16649292328043
+6266,"Agave, raw",Vegetable,6.6,1.6905523412698402,-4.909447658730159
+6267,"Agave, cooked",Vegetable,10.6,4.721804007936508,-5.878195992063492
+6268,"Agave, dried",Vegetable,15.6,6.162503624338624,-9.437496375661375
+6278,"Broccoli, flower clusters, raw",Vegetable,2.3,2.7606687566137555,0.4606687566137557
+6280,"Broccoli, leaves, raw",Vegetable,2.3,2.7606687566137555,0.4606687566137557
+6287,"Juice, tomato, canned, unsalted",Vegetable,0.4,1.0170037169312172,0.6170037169312171
+6289,"Peanut butter, natural",Legume,8.0,7.496038835978834,-0.5039611640211659
+6298,"Artichoke, marinated",Vegetable,3.559,2.3667987380952384,-1.1922012619047617
+6304,"Cabbage, napa, raw",Vegetable,0.6,1.2699248148148163,0.6699248148148164
+6351,"Cattail, narrow leaf shoots, Indigenous",Vegetable,4.5,1.8076455000000007,-2.6923544999999995
+6352,"Rose hips, wild, Indigenous",Fruit,24.1,3.668279444444447,-20.431720555555554
+6358,"Artichoke (Globe, French), frozen, boiled, drained, with salt",Vegetable,4.6,3.8598571164021163,-0.7401428835978834
+6359,"Asparagus, canned, solids and liquid, unsalted",Vegetable,1.0,1.3723661507936507,0.37236615079365065
+6360,"Asparagus, boiled, drained, with salt",Vegetable,2.0,2.1086519841269857,0.10865198412698573
+6361,"Asparagus, frozen, boiled, drained, with salt",Vegetable,1.6,1.5596579761904756,-0.04034202380952445
+6362,"Balsam-pear (bitter gourd, bitter melon), leafy tips, boiled, drained, with salt",Vegetable,1.9,2.5423869841269826,0.6423869841269827
+6363,"Balsam-pear (bitter gourd, bitter melon), pods, boiled, drained, with salt",Vegetable,2.0,1.792205701058203,-0.2077942989417969
+6364,"Bamboo shoots, boiled, drained, with salt",Vegetable,1.0,1.1037196031746042,0.10371960317460416
+6365,"Beans, kidney, all types, mature seeds, boiled, with salt",Legume,6.4,7.033067063492056,0.6330670634920557
+6366,"Beans, kidney, all types, mature seeds, boiled",Legume,6.4,7.033067063492056,0.6330670634920557
+6367,"Beans, kidney, all types, mature seeds, dry",Legume,24.9,18.092683358585862,-6.807316641414136
+6370,"Beans, pinto, frozen, boiled, drained, with salt",Vegetable,5.4,5.903524907407406,0.5035249074074057
+6372,"Beans, snap (Italian, green or yellow), canned, drained solids, unsalted",Vegetable,1.9,2.2584003703703717,0.35840037037037176
+6373,"Beans, snap (Italian, green or yellow), canned, solids and liquid, unsalted",Vegetable,1.5,1.489894365079366,-0.010105634920634099
+6376,"Beet greens, boiled, drained, with salt",Vegetable,2.9,2.2607481269841276,-0.6392518730158723
+6377,"Beets, boiled, drained, with salt",Vegetable,2.0,2.038105621693122,0.03810562169312215
+6379,"Blackberry, wild, raw",Fruit,3.2,2.8519225873015843,-0.34807741269841586
+6381,"Blueberry, wild, raw",Fruit,2.6,4.645619206349206,2.045619206349206
+6386,"Broccoli, frozen, chopped, boiled, drained, with salt",Vegetable,3.0,2.388446111111115,-0.611553888888885
+6387,"Brussels sprouts, boiled, drained, with salt",Vegetable,2.6,3.321122079365078,0.7211220793650779
+6388,"Brussels sprouts, frozen, boiled, drained, with salt",Vegetable,4.1,3.4771150529100576,-0.622884947089942
+6389,"Burdock root, boiled, drained, with salt",Vegetable,1.8,2.033535317460316,0.23353531746031586
+6391,"Cabbage, red, boiled, drained, with salt",Vegetable,2.6,2.5557979629629632,-0.044202037037036845
+6392,"Cabbage, savoy, boiled, drained, with salt",Vegetable,2.8,2.5316634285714277,-0.26833657142857215
+6395,"Cardoon, boiled, drained, with salt",Vegetable,1.7,1.7023608730158735,0.0023608730158735103
+6396,"Carrot, boiled, drained, with salt",Vegetable,3.0,2.412267804232806,-0.5877321957671939
+6397,"Carrot, frozen, boiled, drained, with salt",Vegetable,3.3,1.9096657539682533,-1.3903342460317465
+6398,"Carrot, canned, drained solids, unsalted",Vegetable,1.5,1.5524989021164015,0.052498902116401513
+6399,"Carrot, canned, solids and liquid, unsalted",Vegetable,1.8,1.1095118253968257,-0.6904881746031744
+6400,"Cauliflower, boiled, drained, with salt",Vegetable,2.3,2.0312934656084636,-0.26870653439153624
+6401,"Cauliflower, frozen, boiled, drained, with salt",Vegetable,2.7,2.2635843518518515,-0.4364156481481487
+6403,"Chrysanthemum, garland, boiled, drained, with salt",Vegetable,2.3,2.3763092592592585,0.07630925925925869
+6405,"Collards, frozen, boiled, drained, with salt",Vegetable,2.8,2.9526607936507907,0.15266079365079088
+6406,"Corn, sweet, white, on or off the cob, boiled, drained, with salt",Vegetable,2.7,3.164108055555555,0.4641080555555548
+6407,"Corn, sweet, white, on or off the cob, boiled, drained",Vegetable,2.7,3.8811290846560875,1.1811290846560873
+6408,"Corn, sweet, white, raw",Vegetable,2.7,2.5886665052910045,-0.11133349470899567
+6409,"Corn, sweet, canned, cream style, unsalted",Vegetable,1.2,2.075262281746033,0.8752622817460332
+6410,"Corn, sweet, canned, solids and liquid, unsalted",Vegetable,1.7,2.1401489682539676,0.44014896825396765
+6411,"Corn, sweet, canned, vacuum pack, niblets, unsalted",Vegetable,2.0,1.8746737182539657,-0.12532628174603433
+6412,"Cowpeas (black-eyed peas), immature seeds, frozen, boiled, drained, with salt",Vegetable,6.4,7.05523151154401,0.6552315115440095
+6416,"Cranberry (lingonberry), wild, raw",Fruit,6.7,2.1585961507936506,-4.5414038492063495
+6417,"Cress, garden, boiled, drained, with salt",Vegetable,0.7,1.4950809259259257,0.7950809259259257
+6418,"Dandelion greens, boiled, drained, with salt",Vegetable,2.9,3.288236428571428,0.38823642857142815
+6424,"Eggplant (aubergine, brinjal), boiled, drained, with salt",Vegetable,2.5,1.6090449603174604,-0.8909550396825396
+6438,"Gourd, dishcloth (towelgourd), boiled, drained, with salt",Vegetable,2.9,2.387518095238097,-0.5124819047619029
+6439,"Gourd, white-flowered (calabash gourd), boiled, drained, with salt",Vegetable,1.2,1.0918143650793655,-0.10818563492063449
+6442,"Drumstick (horseradish-tree, moringa), leaves, boiled, drained, salt added",Vegetable,2.0,2.505703015873017,0.5057030158730171
+6443,"Drumstick (horseradish-tree, moringa), pods, boiled, drained, salt added",Vegetable,4.2,2.691516920634922,-1.508483079365078
+6446,"Kale, boiled, drained, with salt",Vegetable,2.3,3.0041449285714283,0.7041449285714285
+6447,"Jute, potherb, boiled, drained, with salt",Vegetable,2.0,3.491887285714287,1.491887285714287
+6448,"Kale, frozen, boiled, drained, with salt",Vegetable,2.3,3.039798582010578,0.7397985820105784
+6449,"Kohlrabi, boiled, drained, with salt",Vegetable,1.1,2.0408573809523802,0.9408573809523801
+6450,"Lambsquarters, boiled, drained, with salt",Vegetable,2.1,2.4651512830687823,0.3651512830687822
+6451,"Leeks (bulb and lower-leaf portion), boiled, drained, with salt",Vegetable,1.0,1.1291239947089955,0.1291239947089955
+6453,"Beans, lima, boiled, drained, with salt",Vegetable,5.3,6.258716600529101,0.958716600529101
+6454,"Beans, lima, baby, frozen, boiled, drained, with salt",Vegetable,4.8,4.962153637566141,0.1621536375661412
+6455,"Beans, lima (fordhook), frozen, boiled, drained, with salt",Vegetable,5.3,5.465750324074077,0.16575032407407697
+6456,"Lotus root, boiled, drained, with salt",Vegetable,3.1,3.4928260582010604,0.3928260582010603
+6458,"Beans, mung, mature seeds, sprouted, bean sprouts, boiled, drained, with salt",Vegetable,0.8,1.8096927777777778,1.0096927777777778
+6459,"Mushroom, boiled, drained, with salt",Vegetable,2.2,2.595030656491655,0.39503065649165503
+6460,"Mushroom, white, microwaved",Vegetable,2.5,2.9893515873015852,0.48935158730158523
+6461,"Mustard greens, boiled, drained, with salt",Vegetable,2.0,2.161296455026454,0.16129645502645396
+6462,"Mustard greens, frozen, boiled, drained, with salt",Vegetable,2.8,2.1013232989417987,-0.6986767010582011
+6463,"Mustard spinach (tendergreen), boiled, drained, with salt",Vegetable,2.0,1.7073998809523823,-0.29260011904761773
+6464,"New Zealand spinach, boiled, drained, with salt",Vegetable,1.4,1.300526984126984,-0.09947301587301594
+6466,"Okra (gumbo), boiled, drained, with salt",Vegetable,2.5,2.4726230687830686,-0.02737693121693141
+6467,"Okra (gumbo), frozen, boiled, drained, with salt",Vegetable,2.1,2.3172571164021156,0.21725711640211554
+6468,"Onion, frozen, chopped, boiled, drained, with salt",Vegetable,1.7,1.7698230158730188,0.06982301587301887
+6469,"Onion, frozen, whole, boiled, drained, with salt",Vegetable,1.4,1.359014021164022,-0.040985978835977876
+6474,"Parsnip, boiled, drained, with salt",Vegetable,4.0,3.2795699206349207,-0.7204300793650793
+6475,"Peas and carrots, frozen, boiled, drained, with salt",Vegetable,3.1,3.341672571428573,0.2416725714285728
+6476,"Peas and onions, frozen, boiled, drained, with salt",Vegetable,2.2,2.6778469761904775,0.47784697619047733
+6477,"Peas, edible-podded (snow peas), boiled, drained, with salt",Vegetable,2.8,2.5542497989417976,-0.24575020105820222
+6478,"Peas, edible-podded (snow peas), frozen, boiled, drained, with salt",Vegetable,3.1,3.4445571693121693,0.3445571693121692
+6479,"Peas, green, canned, drained solids, unsalted",Vegetable,4.1,4.224906711640214,0.1249067116402145
+6480,"Peas, green, canned, solids and liquid, unsalted",Vegetable,3.3,3.4416886931216966,0.14168869312169674
+6481,"Peas, green, boiled, drained, with salt",Vegetable,5.5,5.979421587301585,0.4794215873015846
+6482,"Peas, green, frozen, boiled, drained, with salt",Vegetable,4.5,4.566365185185187,0.06636518518518741
+6483,"Pepper, sweet, green, frozen, chopped, boiled, drained, with salt",Vegetable,0.9,0.9457520899470908,0.04575208994709079
+6484,"Pepper, sweet, red, canned, solids and liquid",Vegetable,1.2,1.3922051190476186,0.1922051190476186
+6485,"Pepper, sweet, red, freeze-dried",Vegetable,21.3,20.772199021164013,-0.5278009788359874
+6486,"Pepper, sweet, red, frozen, chopped, boiled, drained, with salt",Vegetable,0.8,0.977794826839827,0.17779482683982695
+6487,"Pepper, sweet, red, frozen, chopped, boiled, drained",Vegetable,0.8,0.9547215343915343,0.15472153439153424
+6488,"Pepper, sweet, red, frozen, chopped, unprepared",Vegetable,1.6,1.5677183201058211,-0.03228167989417896
+6490,"Peas, pigeon, boiled, drained, with salt",Vegetable,4.2,5.577838412698411,1.3778384126984111
+6491,"Pokeberry shoots, boiled, drained, with salt",Vegetable,1.5,1.6973869047619046,0.19738690476190457
+6509,"Potato, au gratin, homemade, with margarine",Vegetable,1.8,4.342733105820108,2.5427331058201084
+6510,"Potato, flesh and skin, baked, with salt",Vegetable,2.2,2.2585078439153428,0.05850784391534258
+6511,"Potato, flesh, baked, with salt",Vegetable,1.5,2.0073283201058207,0.5073283201058207
+6512,"Potato, skin, baked, with salt",Vegetable,7.9,5.922719256613757,-1.9772807433862436
+6513,"Potato, boiled with skin, flesh, with salt",Vegetable,2.0,1.6390153015873,-0.3609846984127001
+6514,"Potato, boiled with skin, skin only, with salt",Vegetable,3.3,3.46026514814815,0.16026514814815007
+6515,"Potato, boiled without skin, flesh, with salt",Vegetable,2.0,1.7555086243386255,-0.24449137566137447
+6516,"Potato, french-fried, frozen, shoestring, unprepared",Vegetable,2.3,3.2374781216931225,0.9374781216931227
+6517,"Potato, french-fried, frozen, shoestring, heated in oven",Vegetable,2.8,3.6272326406926405,0.8272326406926407
+6518,"Potato, french-fried, frozen, partially fried, cottage cut, heated in oven, with salt",Vegetable,3.2,3.171651786731787,-0.02834821326821313
+6519,"Potato, whole, frozen, boiled, drained, with salt",Vegetable,1.4,1.8180616772486757,0.4180616772486758
+6520,"Potato, mashed, prepared from flakes without milk, whole milk and margarine added",Vegetable,2.3,1.6755507076719562,-0.6244492923280436
+6521,"Potato, flesh, cooked in skin, microwaved, with salt",Vegetable,1.6,2.470531653439152,0.8705316534391518
+6522,"Potato, flesh and skin, cooked in skin, microwaved, with salt",Vegetable,2.3,3.604934629629628,1.3049346296296283
+6523,"Potato, skin, cooked in skin, microwaved, with salt",Vegetable,5.5,7.021153154253155,1.5211531542531551
+6524,"Potato, scalloped, homemade, with margarine",Vegetable,1.9,2.159856571428575,0.2598565714285752
+6525,"Pumpkin leaves, boiled, drained, with salt",Vegetable,2.7,2.4507811746031734,-0.24921882539682683
+6526,"Pumpkin, boiled, drained, with salt",Vegetable,1.1,1.48075988095238,0.38075988095238
+6527,"Pumpkin flowers, boiled, drained, with salt",Vegetable,0.9,1.4303793253968247,0.5303793253968246
+6529,"Radish, oriental (daikon), boiled, drained, with salt",Vegetable,1.6,1.0584910978835982,-0.5415089021164019
+6530,"Raspberry, wild, raw",Fruit,7.5,2.382758563011063,-5.117241436988937
+6531,"Rutabaga (swede), boiled, drained, with salt",Vegetable,1.8,1.5209817592592594,-0.27901824074074066
+6536,"Salsify (oysterplant, vegetable oyster), boiled, drained, with salt",Vegetable,3.1,3.2820483174603168,0.1820483174603167
+6542,"Soybeans, green (edamame), boiled, drained, with salt",Vegetable,4.2,3.833961825396828,-0.366038174603172
+6543,"Soybeans, mature seeds, sprouted, bean sprouts, stir-fried, with salt, no fat added",Vegetable,0.8,3.363444616402121,2.563444616402121
+6544,"Spinach, boiled, drained, with salt",Vegetable,2.4,2.253979642857142,-0.146020357142858
+6545,"Spinach, frozen, boiled, drained, with salt",Vegetable,3.7,3.028111666666667,-0.671888333333333
+6546,"Squash, summer, all varieties, boiled, drained, with salt",Vegetable,1.4,1.5646300793650807,0.16463007936508078
+6549,"Squash, summer, scallop, boiled, drained, with salt",Vegetable,1.9,1.6061515295815298,-0.29384847041847006
+6550,"Squash, summer, zucchini, boiled, drained, with salt",Vegetable,1.0,1.349561785714287,0.349561785714287
+6552,"Squash, summer, zucchini, frozen, boiled, drained, with salt",Vegetable,1.3,1.2237997354497356,-0.07620026455026441
+6553,"Squash, winter, acorn, boiled, mashed, with salt",Vegetable,2.6,1.7174931349206348,-0.8825068650793653
+6554,"Squash, winter, all varieties, baked, with salt",Vegetable,2.8,2.5241705396825416,-0.27582946031745825
+6555,"Squash, winter, butternut, baked, with salt",Vegetable,3.2,1.7259657936507946,-1.4740342063492056
+6557,"Squash, winter, hubbard, baked, with salt",Vegetable,4.9,2.9340466349206364,-1.965953365079364
+6558,"Squash, winter, hubbard, boiled, mashed, with salt",Vegetable,2.9,2.128674222222224,-0.771325777777776
+6560,"Squash, winter, spaghetti, baked or boiled, drained, with salt",Vegetable,1.4,1.4297882936507946,0.029788293650794717
+6564,"Succotash, frozen, boiled, drained, with salt",Vegetable,4.1,3.95147131216931,-0.1485286878306895
+6565,"Swamp cabbage (skunk cabbage, water convulvolus), boiled, drained, with salt",Vegetable,1.9,1.9880606349206353,0.08806063492063543
+6566,"Sweet potato leaves, steamed, with salt",Vegetable,1.9,2.251814190476189,0.3518141904761891
+6567,"Sweet potato, baked, skin removed after baking, with salt",Vegetable,3.3,2.4323838492063485,-0.8676161507936513
+6568,"Sweet potato, boiled without skin, with salt",Vegetable,2.5,2.5439986904761906,0.04399869047619065
+6569,"Sweet potato, frozen, baked, with salt",Vegetable,1.8,1.988900391534391,0.18890039153439098
+6572,"Taro, cooked, with salt",Vegetable,5.1,3.66312292063492,-1.4368770793650798
+6573,"Taro leaves, steamed, with salt",Vegetable,2.0,2.0587790740740717,0.05877907407407168
+6577,"Tofu, fried",Legume,3.9,4.343644179894178,0.44364417989417815
+6578,"Tofu, fried (prepared with calcium sulphate)",Legume,3.9,4.292934126984127,0.3929341269841271
+6579,"Tomato products, canned paste",Vegetable,4.1,4.138132367724867,0.0381323677248675
+6580,"Tomato products, canned, puree",Vegetable,1.9,1.9545269947089947,0.0545269947089948
+6582,"Turnip greens, boiled, drained, with salt",Vegetable,3.5,2.7456218650793636,-0.7543781349206364
+6583,"Turnip greens, frozen, boiled, drained, with salt",Vegetable,3.4,3.038133214285713,-0.361866785714287
+6584,"Turnip, boiled, drained, with salt",Vegetable,2.0,1.6551736111111106,-0.3448263888888894
+6585,"Turnip, frozen, boiled, drained, with salt",Vegetable,2.0,2.11853984006734,0.11853984006733986
+6588,"Yam, boiled, drained or baked, salt added",Vegetable,3.9,4.408178769841267,0.5081787698412668
+6590,"Waxgourd (Chinese preserving melon), boiled, drained, with salt",Vegetable,1.0,1.5447527513227495,0.5447527513227495
+6592,"Vegetables, mixed, frozen, boiled, drained, with salt",Vegetable,4.4,3.1102371984126993,-1.289762801587301
+6612,"Vegetables, asian mix, frozen, boiled, drained (broccoli, green beans, mini corn, snow peas, red pepper)",Vegetable,2.376,2.7057234391534393,0.3297234391534394
+6613,"Vegetables, broccoli and cauliflower, frozen, boiled, drained",Vegetable,2.513,2.492384126984125,-0.020615873015874975
+6614,"Potato, scalloped, dry mix, prepared with water, 2% M.F. milk and margarine",Vegetable,0.807,1.3979847997835502,0.5909847997835501
+6615,"Potato, mashed, prepared from flakes without milk, 2% M.F. milk and margarine added",Vegetable,1.241,2.030547399470898,0.7895473994708979
+6616,"Lettuce, spring mix (mesclun)",Vegetable,1.82,1.8974563068783088,0.07745630687830873
+6617,"Fiddlehead greens (ferns), frozen, boiled, drained",Vegetable,1.86,2.142286164021165,0.2822861640211649
+6618,"Artichoke, canned",Vegetable,3.862,3.7811439417989408,-0.08085605820105934
+6638,"Fruit salad, tropical (pineapple, red and yellow papaya), canned, juice pack, solids and liquid",Fruit,0.966,1.2427652777777787,0.2767652777777787
+6659,"Blueberry, wild, frozen",Fruit,4.4,1.2222068470418472,-3.177793152958153
+6660,"Grape juice, canned or bottled, unsweetened, with added vitamin C",Fruit,0.2,0.9314483809523811,0.7314483809523811
+6661,"Juice, pomegranate",Fruit,0.1,1.21823772005772,1.1182377200577198
+6662,"Juice, apple and grape, with added vitamin C",Fruit,0.2,0.631636216931216,0.43163621693121595
+6663,"Beans, snap (Italian, green or yellow), frozen, microwaved",Vegetable,3.4,2.6345930952380936,-0.7654069047619063
+6664,"Corn, sweet, yellow, frozen, kernels cut off the cob, microwaved",Vegetable,2.6,3.6335172619047618,1.0335172619047617
+6665,"Refried beans, canned, vegetarian",Legume,4.7,4.175345357142858,-0.5246546428571426
+6667,"Coffee whitener (non dairy), liquid, soy creamer",Legume,0.0,2.4497407539682556,2.4497407539682556
+6790,"Kiwi fruit, golden, raw",Fruit,1.4,2.9288420153920147,1.5288420153920148
+6791,"Beans, snap (Italian, green or yellow), fresh, microwaved",Vegetable,3.4,2.8586664206349206,-0.5413335793650793
+6904,"Mushroom, shiitake, raw",Vegetable,2.5,3.232831825396825,0.7328318253968251
+6927,"Plantain, green, fried",Fruit,3.5,3.744519507936509,0.24451950793650878
+6928,"Mushroom, Chanterelle, raw",Vegetable,3.8,3.1288382804232824,-0.6711617195767174
+6929,"Mushroom, morel, raw",Vegetable,2.8,2.6858955555555544,-0.11410444444444545
+6934,"Turnip, Prairie, Indigenous, raw",Vegetable,8.0,5.371765925925927,-2.628234074074073
+6935,"Turnip, Prairie, Indigenous, boiled",Vegetable,7.2,7.2252796031746085,0.02527960317460831
+6936,"Stinging Nettles, Indigenous, blanched",Vegetable,6.9,2.6879291746031733,-4.212070825396827
+6937,"Papaya, canned, heavy syrup pack, drained",Fruit,1.5,3.592440886243389,2.092440886243389
+6943,"Spinach, canned, solids and liquids, unsalted",Vegetable,2.2,1.6846621031746036,-0.5153378968253965
+7051,Orange pineapple juice,Fruit,0.2,0.7652144542124533,0.5652144542124533
+7052,"Corn, sweet, canned, drained solids, rinsed",Vegetable,1.7,2.1040416031746036,0.4040416031746037
+7060,"Chickpeas (garbanzo beans, bengal gram), canned, drained solids",Legume,6.4,6.225050330687825,-0.17494966931217526
+7061,"Chickpeas (garbanzo beans, bengal gram), canned, drained, rinsed",Legume,6.3,7.063327817460319,0.7633278174603193
+7081,"Beans, kidney, red, canned, drained solids",Legume,5.5,6.112999404761904,0.6129994047619043
+7083,"Beans, pinto, canned, drained solids",Legume,5.5,4.987333630952386,-0.5126663690476141
+7085,"Beans, kidney, red, canned, drained and rinsed",Legume,6.0,4.7422068849206385,-1.2577931150793615
+7125,"Pear, Bartlett, raw",Fruit,3.1,2.1893308412698396,-0.9106691587301605
+7126,"Apple, Golden Delicious, raw, with skin",Fruit,2.4,2.1824976084656096,-0.21750239153439033
+7134,"Seaweed, Canadian cultivated Emi-Tsunomata, dried",Vegetable,36.7,25.286698015873,-11.413301984127003
+7135,"Seaweed, Canadian cultivated Emi-Tsunomata, rehydrated",Vegetable,4.5,2.4702711803751796,-2.0297288196248204
+7208,"Cherries, tart, dried, sweetened",Fruit,2.5,6.645849656084655,4.145849656084655
+7209,"Blueberry, dried, sweetened",Fruit,7.5,15.030938495671007,7.530938495671007
+7210,"Cherry, sour, canned, water pack, drained",Fruit,1.2,1.4147453015873006,0.21474530158730065
+7211,"Pear, red anjou, raw",Fruit,3.0,2.0633801111111114,-0.9366198888888886
+7212,"Pear, bosc, raw",Fruit,3.1,1.2645741746031747,-1.8354258253968254
+7213,"Pear, green anjou, raw",Fruit,3.1,1.4895958253968264,-1.6104041746031736
+7214,"Apple, Red Delicious, raw, with skin",Fruit,2.3,2.0355440692640703,-0.26445593073592955
+7215,"Apple, Granny Smith, raw, with skin",Fruit,2.8,1.9663463955026457,-0.8336536044973542
+7216,"Apple, Gala, raw, with skin",Fruit,2.3,1.5379597142857149,-0.762040285714285
+7218,"Apple, Fuji, raw, with skin",Fruit,2.1,2.574942037037039,0.47494203703703874
+7220,"Potato, roasted, frozen, unprepared",Vegetable,2.6,5.03573322751323,2.43573322751323
+7235,"Beans, black, mature seeds, canned, solids and liquid, reduced sodium",Legume,6.9,5.872680092592595,-1.0273199074074055
+7236,"Beans, great northern, canned, solids and liquid, reduced sodium",Legume,4.9,5.390949417989416,0.49094941798941605
+7240,"Beans, kidney, red, canned, solids and liquid, reduced sodium",Legume,5.3,4.405181481481482,-0.8948185185185178
+7241,"Beans, pinto, canned, solids and liquid, reduced sodium",Legume,4.6,4.4685009920634915,-0.13149900793650815
+7242,"Chickpeas (garbanzo beans, bengal gram), canned, solids and liquid, reduced sodium",Legume,4.4,4.4190664550264565,0.019066455026456097
+7243,"Refried beans, canned, reduced sodium",Legume,3.7,4.694539960317459,0.994539960317459
+7264,"Sweet potato, french-fried, frozen, unprepared",Vegetable,5.7,3.394341987734489,-2.305658012265511
+7265,"Sweet potato, french-fried, cross cut, frozen, unprepared",Vegetable,3.4,3.16637126984127,-0.23362873015872987
+7266,"Sweet potato puff, frozen, unprepared",Vegetable,1.9,3.9617552116402135,2.0617552116402136
+7267,"Potato, french-fried, wedge cut, frozen, unprepared",Vegetable,2.4,2.912440542328043,0.5124405423280431
+7268,"Potato, french-fried, cross cut, frozen, unprepared",Vegetable,2.3,3.0115395879120865,0.7115395879120867
+7419,"Apple juice, canned or bottled, unsweetened, calcium and Vitamin C and D added",Fruit,0.3,0.5883478835978826,0.2883478835978826
+7421,"Vegetable juice cocktail, canned, low sodium",Vegetable,0.5,0.940402791005291,0.440402791005291
+7425,"Orange juice, frozen concentrate, undiluted, with added calcium and Vitamin D",Fruit,1.0,3.3300349999999983,2.3300349999999983
+7426,"Raspberry, frozen, unsweetened",Fruit,6.5,4.692620158730156,-1.807379841269844
+7449,Refried beans,Legume,8.0,4.771739576719578,-3.228260423280422
+7579,"Pitahaya (pitaya, dragon fruit, strawberry pear), raw",Fruit,3.0,0.9447837566137571,-2.055216243386243
+7580,"Smoothie, fruit juice, strawberry banana",Fruit,0.6,1.5363547619047606,0.9363547619047606
+7596,"Goji berries, dried",Fruit,13.0,12.104476428571424,-0.8955235714285763
+7597,"Mango, dried, sweetened",Fruit,2.4,7.064069206349207,4.6640692063492075
+7598,"Orange juice, frozen concentrate, diluted, with added calcium and Vitamin D",Fruit,0.2,0.7552694047619047,0.5552694047619047
+7599,"Cabbage, kimchi",Vegetable,1.6,1.4255702380952395,-0.17442976190476056
+7600,"Escarole, boiled, drained",Vegetable,2.8,1.3092263492063494,-1.4907736507936504
+7601,"Broccoli, chinese, raw",Vegetable,2.6,2.3344818253968262,-0.26551817460317384
+7693,"Ginger root, pickled, canned, with artificial sweetener",Vegetable,2.6,1.2154650396825404,-1.3845349603174597
+7694,"Pepper, hot pickled, canned",Vegetable,2.6,1.8081908068783075,-0.7918091931216926
+7695,"Potato, mashed, ready-to-eat",Vegetable,1.9,1.6978042050264532,-0.20219579497354667
+7772,"Tofu, silken, refrigerated",Legume,0.1,0.24423664021164015,0.14423664021164015
+7786,"Haskap berry, raw",Fruit,1.3,3.255212322751324,1.955212322751324
+7820,Baobab powder,Fruit,44.5,21.071064894179894,-23.428935105820106
+7822,"Raspberries, puree, seedless",Fruit,0.9,2.9192429656084657,2.019242965608466
+7823,"Raspberries, puree, with seeds",Fruit,4.3,4.4126801190476135,0.11268011904761366
+7824,"Plantain, green, raw",Fruit,2.2,3.840095444444448,1.640095444444448
+7825,"Plantain, green, boiled",Fruit,2.6,3.6694831481481525,1.0694831481481524
+7826,Raspberry juice concentrate,Fruit,1.1,7.304989576719577,6.204989576719576

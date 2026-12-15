@@ -1,0 +1,123 @@
+item,form,price_per_lb,yield_factor,cnf_pattern
+Apples,Fresh,1.8609,0.9,^apple
+"Apples, applesauce",Canned,1.2081,1,^applesauce
+Apricots,Fresh,3.8037,0.93,^apricot
+"Apricots, in juice",Canned,2.1078,1,^apricot
+Apricots,Dried,8.6343,1,^apricot
+Bananas,Fresh,0.6096,0.64,^banana
+Blackberries,Fresh,6.8345,0.96,^blackberr
+Blackberries,Frozen,4.7058,1,^blackberr
+Blueberries,Fresh,5.1325,0.95,^blueberr
+Blueberries,Frozen,4.1993,1,^blueberr
+Cantaloupe,Fresh,0.7919,0.51,^melon.*cantaloup|^cantaloup
+Cherries,Fresh,3.6599,0.92,^cherr
+"Cherries, in syrup or water",Canned,6.3083,0.65,^cherr
+Clementines,Fresh,1.5856,0.77,^clementine|^tangerine|^mandarin
+Cranberries,Dried,5.2639,1,^cranberr
+Dates,Dried,5.8879,1,^date
+Figs,Dried,8.0491,0.96,^fig
+"Fruit cocktail, in juice",Canned,2.6505,1,^fruit cocktail
+Grapefruit,Fresh,1.3958,0.49,^grapefruit
+Grapes,Fresh,2.2484,0.96,^grape\b
+Grapes (raisins),Dried,4.3283,1,^raisin
+Honeydew,Fresh,1.2501,0.46,^melon.*honeydew|^honeydew
+Kiwi,Fresh,2.8347,0.76,^kiwi
+Mangoes,Fresh,1.4587,0.71,^mango
+Mangoes,Dried,10.1097,1,^mango
+Nectarines,Fresh,2.4753,0.91,^nectarine
+Oranges,Fresh,1.4397,0.68,^orange
+Papaya,Fresh,1.3055,0.62,^papaya
+Papaya,Dried,8.1746,1,^papaya
+Peaches,Fresh,2.4571,0.96,^peach
+"Peaches, in juice",Canned,2.4868,1,^peach
+Peaches,Frozen,3.7598,1,^peach
+Pears,Fresh,1.9167,0.9,^pear\b
+"Pears, in juice",Canned,2.329,1,^pear\b
+Pineapple,Fresh,0.6684,0.51,^pineapple
+"Pineapple, in juice",Canned,1.7215,1,^pineapple
+Pineapple,Dried,7.948,1,^pineapple
+Plum,Fresh,2.6582,0.94,^plum
+Plum (prunes),Dried,6.9064,1,^prune|^plum
+Pomegranate,Fresh,2.4756,0.56,^pomegranate
+Raspberries,Fresh,7.9668,0.96,^raspberr
+Raspberries,Frozen,6.2096,1,^raspberr
+Strawberries,Fresh,3.0787,0.94,^strawberr
+Strawberries,Frozen,3.4675,1,^strawberr
+Watermelon,Fresh,0.4058,0.52,^watermelon|^melon.*watermelon
+Acorn squash,Fresh,1.2414,0.4586,^squash.*acorn
+Artichoke,Fresh,2.5069,0.375,^artichoke
+Artichoke,Canned,3.5051,0.65,^artichoke
+Asparagus,Fresh,3.2125,0.4938,^asparagus
+Asparagus,Canned,3.6763,0.65,^asparagus
+Asparagus,Frozen,6.7809,1.0335,^asparagus
+Avocados,Fresh,2.2624,0.7408,^avocado
+Beets,Canned,1.2579,0.65,^beet\b|^beets\b
+Black beans,Canned,1.3063,0.65,"^beans?, black\b"
+Black beans,Dried,1.6585,2.4692,"^beans?, black\b"
+Blackeye peas,Canned,1.4209,0.65,^cowpea|^black-?eyed pea
+Blackeye peas,Dried,2.1255,2.5397,^cowpea|^black-?eyed pea
+Broccoli heads,Fresh,3.0236,0.78,^broccoli
+Broccoli,Frozen,2.5725,0.8818,^broccoli
+Brussels sprouts,Fresh,3.0395,1.06,^brussels sprout
+Brussels sprouts,Frozen,2.885,0.96,^brussels sprout
+Butternut squash,Fresh,1.271,0.714,^squash.*butternut
+"Cabbage, green",Fresh,0.8266,0.7788,^cabbage
+"Carrots, raw whole",Fresh,1.0055,0.89,^carrot
+Carrots,Canned,1.3206,0.65,^carrot
+Carrots,Frozen,2.0378,0.98,^carrot
+Cauliflower heads,Fresh,2.1244,0.8926,^cauliflower
+Cauliflower,Frozen,2.7191,0.9304,^cauliflower
+"Celery, trimmed bunches",Fresh,1.3278,0.73,^celery
+Collard greens,Fresh,2.4833,1.16,^collard
+Collard greens,Canned,1.4163,0.65,^collard
+Collard greens,Frozen,2.724,0.8818,^collard
+Corn,Fresh,2.1028,0.54,"^corn, sweet"
+Corn,Canned,1.2188,0.65,"^corn, sweet"
+Corn,Frozen,1.8251,0.963,"^corn, sweet"
+Cucumbers with peel,Fresh,1.0928,0.97,^cucumber
+Great northern beans,Canned,1.1673,0.65,"^beans?, great northern"
+Great northern beans,Dried,1.8728,2.4692,"^beans?, great northern"
+Green beans,Fresh,2.6592,0.8466,"^beans?, snap"
+Green beans,Canned,1.1829,0.65,"^beans?, snap"
+Green beans,Frozen,2.1733,0.903,"^beans?, snap"
+Green peas,Canned,1.4219,0.65,"^peas?, green"
+Green peas,Frozen,2.191,0.8924,"^peas?, green"
+Green peppers,Fresh,1.5033,0.82,"^pepper, sweet, green"
+Red peppers,Fresh,1.7052,0.82,"^pepper, sweet, red"
+Kale,Fresh,3.5711,1.05,^kale
+Kale,Frozen,2.2805,0.8995,^kale
+Kidney beans,Canned,1.1999,0.65,"^beans?, kidney"
+Kidney beans,Dried,1.9963,2.4692,"^beans?, kidney"
+Lentils,Dried,1.9577,2.4692,^lentil
+"Lettuce, iceberg",Fresh,1.4784,0.95,"^lettuce, iceberg"
+"Lettuce, romaine, heads",Fresh,2.4385,0.94,"^lettuce, (cos|romaine)"
+Lima beans,Canned,1.6271,0.65,"^beans?, lima|^lima bean"
+Lima beans,Frozen,2.8348,1.097,"^beans?, lima|^lima bean"
+Lima beans,Dried,2.6543,2.5397,"^beans?, lima|^lima bean"
+"Mixed vegetables, peas and carrots",Canned,1.6133,0.65,^peas and carrots
+"Mixed vegetables, peas and carrots",Frozen,2.0589,0.99,^peas and carrots
+"Mushrooms, whole",Fresh,4.1545,0.97,^mushroom
+Mustard greens,Canned,1.4147,0.65,^mustard greens
+Mustard greens,Frozen,2.9202,0.7478,^mustard greens
+Navy beans,Canned,1.2345,0.65,"^beans?, navy"
+Navy beans,Dried,1.7058,2.4692,"^beans?, navy"
+Okra,Fresh,5.6803,0.7695,^okra
+Okra,Frozen,2.6529,0.8995,^okra
+Olives,Canned,5.989,1,^olive
+Onions,Fresh,1.0622,0.9,"^onion, (raw|boiled|sweet|yellow|red|white)"
+Pinto beans,Canned,1.2121,0.65,"^beans?, pinto"
+Pinto beans,Dried,1.5024,2.4692,"^beans?, pinto"
+Potatoes,Fresh,0.9215,0.8113,^potato\b
+Potatoes,Canned,1.1037,0.65,^potato\b
+Pumpkin,Canned,2.0809,1,^pumpkin
+Radish,Fresh,1.851,0.9,^radish
+"Spinach, eaten raw",Fresh,4.5004,1,^spinach
+Spinach,Canned,1.6709,0.65,^spinach
+Spinach,Frozen,2.469,0.776,^spinach
+Sweet potatoes,Fresh,1.1646,0.8818,^sweet potato
+"Tomatoes, large round",Fresh,2.1424,0.91,"^tomato, red|^tomatoes?, red"
+Tomatoes,Canned,1.2082,1,"^tomato, red|^tomatoes?, red"
+Turnip greens,Fresh,2.9721,0.75,^turnip greens
+Turnip greens,Canned,1.3974,0.65,^turnip greens
+Turnip greens,Frozen,2.9198,0.776,^turnip greens
+Zucchini,Fresh,1.6391,0.7695,^squash.*zucchini|^zucchini

@@ -1,0 +1,114 @@
+Food_Code,Food_Description_EN,category,predicted_fiber_g
+1524,"Carissa (natalplum), raw",Fruit,3.2
+1541,"Currant, european black, raw",Fruit,3.8
+1548,"Fig, canned, extra heavy syrup pack, solids and liquid",Fruit,1.4
+1577,"Groundcherry, raw",Fruit,2.8
+1582,"Java-plum, raw",Fruit,2.0
+1583,"Jujube (chinese date), raw",Fruit,2.7
+1600,"Longan, dried",Fruit,12.5
+1612,"Oheloberry, raw",Fruit,0.8
+1638,"Peach, dehydrated (low moisture), sulphured, uncooked",Fruit,7.5
+1639,"Peach, dehydrated (low moisture), sulphured, cooked",Fruit,4.5
+1655,"Persimmon, Indigenous, raw",Fruit,3.9
+1660,"Pitanga, raw",Fruit,1.7
+1670,"Prune, dehydrated (low moisture), uncooked",Fruit,12.1
+1671,"Prune, dehydrated (low moisture), cooked",Fruit,3.8
+1680,"Roselle, raw",Fruit,2.7
+1681,"Rose-apple, raw",Fruit,1.2
+1751,"Haw, scarlet, meat and skin, raw",Fruit,2.3
+1984,"Amaranth leaves, fresh",Vegetable,1.9
+1985,"Amaranth leaves, boiled, drained",Vegetable,2.1
+1986,"Arrowhead, raw",Vegetable,5.1
+1987,"Arrowhead, boiled, drained",Vegetable,4.6
+1995,"Balsam-pear (bitter gourd, bitter melon), leafy tips, raw",Vegetable,1.1
+2031,"Butterbur (fuki), raw",Vegetable,1.1
+2032,"Butterbur (fuki), boiled, drained",Vegetable,1.3
+2033,"Butterbur (fuki), canned",Vegetable,0.8
+2073,"Cornsalad (lamb's lettuce), raw",Vegetable,1.6
+2079,"Cowpeas, young pods with seeds, boiled, drained",Vegetable,3.0
+2080,"Beans, yardlong, (asparagus bean or cowpea), raw",Vegetable,2.9
+2081,"Beans, yardlong, (asparagus bean or cowpea), boiled, drained",Vegetable,3.2
+2082,"Cowpeas, leafy tips, raw",Vegetable,2.7
+2083,"Cowpeas, leafy tips, boiled, drained",Vegetable,1.1
+2099,"Beans, hyacinth, immature seeds, boiled, drained",Vegetable,2.9
+2101,"Jew's ear (cloud or wood ear, pepeao), raw",Vegetable,0.9
+2102,"Jew's ear (cloud or wood ear, pepeao), dried",Vegetable,9.7
+2103,"Jute, potherb, raw",Vegetable,1.8
+2188,"Pumpkin flowers, raw",Vegetable,1.2
+2190,"Pumpkin leaves, raw",Vegetable,1.6
+2194,"Purslane, raw",Vegetable,1.7
+2195,"Purslane, boiled, drained",Vegetable,2.2
+2206,"Sesbania flowers, raw",Vegetable,2.1
+2207,"Sesbania flowers, steamed",Vegetable,2.7
+2229,"Squash, summer, zucchini in tomato juice, canned",Vegetable,1.7
+2251,"Taro shoots, raw",Vegetable,1.3
+2252,"Taro shoots, cooked",Vegetable,1.3
+2253,"Taro, Tahitian, raw",Vegetable,3.6
+2254,"Taro, Tahitian, cooked",Vegetable,3.5
+2257,"Tomato, red, ripe, canned with green chilies",Vegetable,1.4
+2273,"Vine spinach, raw",Vegetable,2.2
+2279,"Winged beans (goa bean), green, raw",Vegetable,0.8
+2280,"Winged beans (goa bean), green, boiled, drained",Vegetable,0.9
+2281,"Winged beans (goa bean) leaves, raw",Vegetable,4.5
+2282,"Winged beans (goa bean) tuber, raw",Vegetable,6.8
+2286,"Yambean (jicama), tuber, boiled, drained",Vegetable,2.6
+2287,"Borage, raw",Vegetable,2.2
+2288,"Borage, boiled, drained",Vegetable,2.0
+2292,"Eppaw, raw",Vegetable,4.0
+3245,"Beans, adzuki, canned, sweetened",Legume,6.0
+3246,"Beans, adzuki, yokan (bean jelly)",Legume,5.8
+3249,"Beans, baked, canned, with beef",Legume,5.6
+3287,"Beans, hyacinth, mature seeds, boiled, drained",Legume,5.1
+3295,"Moth beans, mature seeds, dry",Legume,17.0
+3296,"Moth beans, mature seeds, boiled",Legume,6.3
+3321,"Soybean, fermented products, tempeh (tempe)",Legume,4.3
+3326,"Soy meal, defatted",Legume,18.6
+3332,Okara,Legume,2.8
+3333,"Tofu, fuyu, salted and fermented (prepared with magnesium chloride)",Legume,1.6
+3337,"Beans, winged (goa beans), mature seeds, boiled",Legume,5.3
+3355,"Beans, hyacinth, mature seeds, boiled, drained, salt added",Legume,5.1
+3359,"Moth beans, mature seeds, boiled, salt added",Legume,6.3
+3371,"Tofu, fuyu, salted and fermented (with calcium sulphate)",Legume,1.7
+3373,"Beans, winged (goa beans), mature seeds, boiled, with salt",Legume,5.3
+4853,"Lemon grass (citronella), raw",Vegetable,3.4
+4882,"Cabbage, napa, cooked",Vegetable,1.3
+4906,"Fiddlehead greens (ferns), raw",Vegetable,2.0
+4986,"Soybean, fermented products, Tempeh (tempe), cooked",Legume,4.2
+5889,"Mashu roots, (sweetvetch) Indigenous, raw",Vegetable,6.1
+5900,"Sourdock (sorrel), Indigenous, young leaves",Vegetable,2.8
+5908,"Willow, Indigenous, leaves in oil",Vegetable,4.2
+5909,"Willow, Indigenous, young leaves, chopped",Vegetable,5.2
+5936,"Netted willow, Indigenous, leaves, raw",Vegetable,3.5
+5937,"Mountain sorrel, Indigenous, leaves, raw",Vegetable,3.7
+5938,"Black crowberry (curlewberry), Indigenous",Fruit,2.0
+5939,"Cloudberry (bakeapple), Indigenous",Fruit,2.7
+6189,"Sweet potato, flour",Vegetable,6.7
+6279,"Broccoli, stalks, raw",Vegetable,2.4
+6357,"Arrowhead, boiled, drained, with salt",Vegetable,4.6
+6368,"Beans, kidney, sprouted, boiled, drained, with salt",Vegetable,1.2
+6369,"Beans, navy, mature seeds, sprouted, boiled, drained, with salt",Vegetable,2.5
+6371,"Beans, pinto, mature seeds, sprouted, boiled, drained, with salt",Vegetable,1.8
+6382,"Borage, boiled, drained, with salt",Vegetable,2.0
+6385,"Broadbeans (fava beans), fresh, boiled, drained, with salt",Vegetable,3.1
+6390,"Butterbur (fuki), boiled, drained, with salt",Vegetable,1.3
+6402,"Celeriac, boiled, drained, with salt",Vegetable,1.5
+6414,"Cowpeas, leafy tips, boiled, drained, with salt",Vegetable,1.1
+6415,"Cowpeas, young pods with seeds, boiled, drained, with salt",Vegetable,3.0
+6419,"Dock (sorrel), boiled, drained, with salt",Vegetable,2.3
+6440,"Grapefruit juice, pink, raw",Fruit,0.7
+6444,"Huckleberries, raw",Fruit,1.1
+6445,"Beans, hyacinth, immature seeds, boiled, drained, salt added",Vegetable,2.9
+6452,"Lentils, sprouted, stir-fried, with salt, no fat added",Vegetable,2.7
+6528,"Purslane, boiled, drained, with salt",Vegetable,2.2
+6539,"Sesbania flowers, steamed, with salt",Vegetable,2.6
+6556,"Squash, winter, butternut, frozen, boiled, with salt",Vegetable,1.7
+6559,"Beans, yardlong (asparagus bean or cowpea), boiled, drained, salt added",Vegetable,3.2
+6563,"Succotash, boiled, drained, with salt",Vegetable,5.3
+6574,"Taro shoots, cooked, with salt",Vegetable,1.3
+6575,"Taro, tahitian, cooked, with salt",Vegetable,3.5
+6587,"Yambean (jicama), tuber, boiled, drained, with salt",Vegetable,2.4
+6589,"Winged beans (goa bean), green, boiled, drained, with salt",Vegetable,0.9
+7017,"Melon, horned",Fruit,2.5
+7053,"Peas, green, canned, drained solids, rinsed",Vegetable,4.5
+7086,"Beans, pinto, canned, drained and rinsed",Legume,5.5
+7821,"Cherry juice, tart",Fruit,2.5

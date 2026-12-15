@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+# leftover from an earlier build on 2026-12-10; the pipeline now writes data/fiber_data_final.csv
+data/final_foods.csv
