@@ -4,7 +4,7 @@
 
 A Streamlit app that helps people reach a fiber goal with fruits, vegetables and legumes they would actually buy and cook. You can enter what you are already eating (food + amount, in grams or ounces) or start from nothing to plan meal prep. The app computes the fiber still missing and suggests foods to add by food group, ordered from most to least commonly cooked.
 
-**Live app:** <!-- paste the Streamlit Community Cloud link here -->
+**Live app:** https://fiber-intake-explorer.streamlit.app/
 
 Not personal dietary advice.
 
