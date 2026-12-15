@@ -69,8 +69,7 @@ Fiber Intake Explorer/
 ├── requirements.txt
 ├── data/                  # raw CNF / FNDDS / ERS files + generated CSVs
 ├── notebooks/
-│   ├── final project analysis.ipynb       # final analysis: linking, validation, error analysis, classifier, regression
-│   └── fiber_data_preparation_eda.ipynb   # midterm cleaning and EDA (reference only)
+│   └── final project analysis.ipynb   # final analysis: linking, validation, error analysis, classifier, regression
 ├── figures/               # figures saved by the analysis notebook
 └── src/                   # data pipeline used by the notebook and the run steps above
     ├── build_final_data.py    # final data pipeline from raw CNF; commonness evaluation
@@ -82,7 +81,7 @@ Fiber Intake Explorer/
 
 `.streamlit/config.toml` sets the app colour theme.
 
-`data/fiber_data.csv` and `data/fiber_data_recommendation.csv` are midterm outputs written by the midterm notebook; the final pipeline does not read them.
+The midterm version of the project (app, cleaning/EDA notebook and its output CSVs) is kept in the git history under the tag [`midterm`](https://github.com/yixiao-xiong/Fiber-Intake-Explorer/tree/midterm).
 
 ## Main results
 
