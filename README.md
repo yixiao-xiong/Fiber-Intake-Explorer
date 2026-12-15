@@ -56,7 +56,7 @@ python src/fiber_model.py        # regression -> data/fiber_model_*.csv
 streamlit run app.py
 ```
 
-Or run `notebooks/final_project_analysis.ipynb` top to bottom (from the `notebooks/` folder): it does the same three steps cell by cell, writes the same CSVs and saves the figures to `figures/`.
+Or run `notebooks/final project analysis.ipynb` top to bottom (from the `notebooks/` folder): it does the same three steps cell by cell, writes the same CSVs and saves the figures to `figures/`.
 
 The generated CSVs are committed, so `streamlit run app.py` works without the three pipeline steps. Re-running them gives identical files (fixed seeds). Streamlit 1.45 or newer is needed (pixel column widths).
 
@@ -69,7 +69,7 @@ Fiber Intake Explorer/
 ├── requirements.txt
 ├── data/                  # raw CNF / FNDDS / ERS files + generated CSVs
 ├── notebooks/
-│   ├── final_project_analysis.ipynb       # final analysis: linking, validation, error analysis, classifier, regression
+│   ├── final project analysis.ipynb       # final analysis: linking, validation, error analysis, classifier, regression
 │   └── fiber_data_preparation_eda.ipynb   # midterm cleaning and EDA (reference only)
 ├── figures/               # figures saved by the analysis notebook
 └── src/                   # data pipeline used by the notebook and the run steps above
